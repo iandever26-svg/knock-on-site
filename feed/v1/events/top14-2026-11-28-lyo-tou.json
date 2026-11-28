@@ -2,14 +2,14 @@
  "schema_version": "1.0.0",
  "match_id": "top14-2026-11-28-lyo-tou",
  "matchId": "top14-2026-11-28-lyo-tou",
- "updated_at": "2026-11-28T20:38:39.452Z",
+ "updated_at": "2026-11-28T21:03:04.851Z",
  "final": false,
  "scores_verified": true,
  "provenance": [
   {
    "source_name": "espn_core_api",
    "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270559/events/604428/competitions/604428/plays?limit=400",
-   "fetched_at": "2026-11-28T20:38:39.452Z",
+   "fetched_at": "2026-11-28T21:03:04.851Z",
    "espn_event_id": "604428",
    "espn_league_id": 270559
   }
@@ -143,15 +143,57 @@
    "playerOn": "Theo William",
    "playerOff": "Fousseynou Cissokho",
    "label": "Substitution"
+  },
+  {
+   "id": "espn-1909262",
+   "minute": 32,
+   "period": "1H",
+   "type": "try",
+   "team": "away",
+   "player": "Simon Daroque",
+   "detail": "Try (21-8)",
+   "playerName": "Simon Daroque",
+   "label": "Try",
+   "scoreAfter": {
+    "home": 21,
+    "away": 8
+   }
+  },
+  {
+   "id": "espn-1909263",
+   "minute": 33,
+   "period": "1H",
+   "type": "conversion_made",
+   "team": "away",
+   "player": "Lucien Richardis",
+   "detail": "Conversion (21-10)",
+   "playerName": "Lucien Richardis",
+   "label": "Conversion",
+   "scoreAfter": {
+    "home": 21,
+    "away": 10
+   }
+  },
+  {
+   "id": "espn-1909264",
+   "minute": 34,
+   "period": "1H",
+   "type": "substitution",
+   "team": "home",
+   "player": "Charlie Cassang",
+   "detail": "replaces Baptiste Couilloud",
+   "playerOn": "Charlie Cassang",
+   "playerOff": "Baptiste Couilloud",
+   "label": "Substitution"
   }
  ],
  "score_source": "espn_scoreboard",
  "score": {
   "home": 21,
-  "away": 3
+  "away": 10
  },
  "plays_summed": {
   "home": 21,
-  "away": 3
+  "away": 10
  }
 }

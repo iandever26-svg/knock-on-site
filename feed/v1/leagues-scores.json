@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "generatedAt": "2026-11-28T20:38:39.452Z",
- "updatedAt": "2026-11-28T20:38:39.452Z",
+ "generatedAt": "2026-11-28T21:03:04.851Z",
+ "updatedAt": "2026-11-28T21:03:04.851Z",
  "note": "ESPN-sourced; may lag",
  "scores": [
   {
@@ -12,12 +12,12 @@
    "away_score": 12,
    "clock": "FT",
    "period": "FT",
-   "updated_at": "2026-11-28T20:38:39.452Z",
+   "updated_at": "2026-11-28T21:03:04.851Z",
    "provenance": [
     {
      "source_name": "espn",
      "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard",
-     "fetched_at": "2026-11-28T20:38:39.452Z",
+     "fetched_at": "2026-11-28T21:03:04.851Z",
      "espn_event_id": "604424",
      "may_lag": true
     }
@@ -35,12 +35,12 @@
    "away_score": 10,
    "clock": "FT",
    "period": "FT",
-   "updated_at": "2026-11-28T20:38:39.452Z",
+   "updated_at": "2026-11-28T21:03:04.851Z",
    "provenance": [
     {
      "source_name": "espn",
      "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard",
-     "fetched_at": "2026-11-28T20:38:39.452Z",
+     "fetched_at": "2026-11-28T21:03:04.851Z",
      "espn_event_id": "604425",
      "may_lag": true
     }
@@ -58,12 +58,12 @@
    "away_score": 23,
    "clock": "FT",
    "period": "FT",
-   "updated_at": "2026-11-28T20:38:39.452Z",
+   "updated_at": "2026-11-28T21:03:04.851Z",
    "provenance": [
     {
      "source_name": "espn",
      "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard",
-     "fetched_at": "2026-11-28T20:38:39.452Z",
+     "fetched_at": "2026-11-28T21:03:04.851Z",
      "espn_event_id": "604427",
      "may_lag": true
     }
@@ -76,27 +76,24 @@
   {
    "schema_version": "1.0.0",
    "match_id": "top14-2026-11-28-lyo-tou",
-   "status": "live",
+   "status": "ht",
    "home_score": 21,
-   "away_score": 3,
-   "clock": null,
-   "period": "1H",
-   "updated_at": "2026-11-28T20:38:39.452Z",
+   "away_score": 10,
+   "clock": "HT",
+   "period": "HT",
+   "updated_at": "2026-11-28T21:03:04.851Z",
    "provenance": [
     {
      "source_name": "espn",
      "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard",
-     "fetched_at": "2026-11-28T20:38:39.452Z",
+     "fetched_at": "2026-11-28T21:03:04.851Z",
      "espn_event_id": "604428",
-     "may_lag": true,
-     "espn_display_clock": "1'",
-     "espn_clock_seconds": 0,
-     "espn_period": 1
+     "may_lag": true
     }
    ],
-   "latest_event_minute": 28,
+   "latest_event_minute": 34,
    "latest_event_period": "1H",
-   "latest_event_seen_at": "2026-11-28T20:38:39.452Z"
+   "latest_event_seen_at": "2026-11-28T21:03:04.851Z"
   },
   {
    "schema_version": "1.0.0",
@@ -106,12 +103,12 @@
    "away_score": 27,
    "clock": "FT",
    "period": "FT",
-   "updated_at": "2026-11-28T20:38:39.452Z",
+   "updated_at": "2026-11-28T21:03:04.851Z",
    "provenance": [
     {
      "source_name": "espn",
      "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard",
-     "fetched_at": "2026-11-28T20:38:39.452Z",
+     "fetched_at": "2026-11-28T21:03:04.851Z",
      "espn_event_id": "604430",
      "may_lag": true
     }
@@ -129,12 +126,12 @@
    "away_score": 28,
    "clock": "FT",
    "period": "FT",
-   "updated_at": "2026-11-28T20:38:39.452Z",
+   "updated_at": "2026-11-28T21:03:04.851Z",
    "provenance": [
     {
      "source_name": "espn",
      "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard",
-     "fetched_at": "2026-11-28T20:38:39.452Z",
+     "fetched_at": "2026-11-28T21:03:04.851Z",
      "espn_event_id": "604429",
      "may_lag": true
     }
