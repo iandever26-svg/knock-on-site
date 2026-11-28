@@ -2,14 +2,14 @@
  "schema_version": "1.0.0",
  "match_id": "top14-2026-11-28-lyo-tou",
  "matchId": "top14-2026-11-28-lyo-tou",
- "updated_at": "2026-11-28T21:41:00.511Z",
- "final": false,
+ "updated_at": "2026-11-28T22:08:48.845Z",
+ "final": true,
  "scores_verified": true,
  "provenance": [
   {
    "source_name": "espn_core_api",
    "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270559/events/604428/competitions/604428/plays?limit=400",
-   "fetched_at": "2026-11-28T21:41:00.511Z",
+   "fetched_at": "2026-11-28T22:08:48.845Z",
    "espn_event_id": "604428",
    "espn_league_id": 270559
   }
@@ -487,6 +487,71 @@
    "detail": "Conversion (35-22)",
    "playerName": "Lucien Richardis",
    "label": "Conversion",
+   "scoreAfter": {
+    "home": 35,
+    "away": 22
+   }
+  },
+  {
+   "id": "espn-1909332",
+   "minute": 70,
+   "period": "2H",
+   "type": "yellow_card",
+   "team": "home",
+   "player": "Marvin Okuya",
+   "detail": "Yellow card (35-22)",
+   "playerName": "Marvin Okuya",
+   "label": "Yellow card",
+   "scoreAfter": {
+    "home": 35,
+    "away": 22
+   }
+  },
+  {
+   "id": "espn-1909328",
+   "minute": 70,
+   "period": "2H",
+   "type": "substitution",
+   "team": "home",
+   "player": "Irakli Aptsiauri",
+   "detail": "replaces Matteo Nocera",
+   "playerOn": "Irakli Aptsiauri",
+   "playerOff": "Matteo Nocera",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909330",
+   "minute": 70,
+   "period": "2H",
+   "type": "substitution",
+   "team": "home",
+   "player": "Maxime Gouzou",
+   "detail": "replaces Beka Shvangiradze",
+   "playerOn": "Maxime Gouzou",
+   "playerOff": "Beka Shvangiradze",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909335",
+   "minute": 72,
+   "period": "2H",
+   "type": "substitution",
+   "team": "away",
+   "player": null,
+   "detail": "replaces Lucas Vigneres",
+   "playerOff": "Lucas Vigneres",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909334",
+   "minute": 78,
+   "period": "2H",
+   "type": "red_card",
+   "team": "away",
+   "player": "Lucien Richardis",
+   "detail": "Red card (35-22)",
+   "playerName": "Lucien Richardis",
+   "label": "Red card",
    "scoreAfter": {
     "home": 35,
     "away": 22
