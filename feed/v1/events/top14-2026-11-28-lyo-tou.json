@@ -2,14 +2,14 @@
  "schema_version": "1.0.0",
  "match_id": "top14-2026-11-28-lyo-tou",
  "matchId": "top14-2026-11-28-lyo-tou",
- "updated_at": "2026-11-28T21:03:04.851Z",
+ "updated_at": "2026-11-28T21:17:42.175Z",
  "final": false,
  "scores_verified": true,
  "provenance": [
   {
    "source_name": "espn_core_api",
    "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270559/events/604428/competitions/604428/plays?limit=400",
-   "fetched_at": "2026-11-28T21:03:04.851Z",
+   "fetched_at": "2026-11-28T21:17:42.175Z",
    "espn_event_id": "604428",
    "espn_league_id": 270559
   }
@@ -185,15 +185,57 @@
    "playerOn": "Charlie Cassang",
    "playerOff": "Baptiste Couilloud",
    "label": "Substitution"
+  },
+  {
+   "id": "espn-1909266",
+   "minute": 40,
+   "period": "2H",
+   "type": "substitution",
+   "team": "home",
+   "player": "Baptiste Couilloud",
+   "detail": "replaces Charlie Cassang",
+   "playerOn": "Baptiste Couilloud",
+   "playerOff": "Charlie Cassang",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909268",
+   "minute": 43,
+   "period": "2H",
+   "type": "penalty_goal_made",
+   "team": "home",
+   "player": "Leo Berdeu",
+   "detail": "Penalty (24-10)",
+   "playerName": "Leo Berdeu",
+   "label": "Penalty",
+   "scoreAfter": {
+    "home": 24,
+    "away": 10
+   }
+  },
+  {
+   "id": "espn-1909269",
+   "minute": 49,
+   "period": "2H",
+   "type": "red_card",
+   "team": "home",
+   "player": "Beka Saginadze",
+   "detail": "Red card (24-10)",
+   "playerName": "Beka Saginadze",
+   "label": "Red card",
+   "scoreAfter": {
+    "home": 24,
+    "away": 10
+   }
   }
  ],
  "score_source": "espn_scoreboard",
  "score": {
-  "home": 21,
+  "home": 24,
   "away": 10
  },
  "plays_summed": {
-  "home": 21,
+  "home": 24,
   "away": 10
  }
 }
