@@ -2,14 +2,14 @@
  "schema_version": "1.0.0",
  "match_id": "top14-2026-11-28-lyo-tou",
  "matchId": "top14-2026-11-28-lyo-tou",
- "updated_at": "2026-11-28T21:17:42.175Z",
+ "updated_at": "2026-11-28T21:41:00.511Z",
  "final": false,
  "scores_verified": true,
  "provenance": [
   {
    "source_name": "espn_core_api",
    "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270559/events/604428/competitions/604428/plays?limit=400",
-   "fetched_at": "2026-11-28T21:17:42.175Z",
+   "fetched_at": "2026-11-28T21:41:00.511Z",
    "espn_event_id": "604428",
    "espn_league_id": 270559
   }
@@ -227,15 +227,279 @@
     "home": 24,
     "away": 10
    }
+  },
+  {
+   "id": "espn-1909272",
+   "minute": 49,
+   "period": "2H",
+   "type": "substitution",
+   "team": "away",
+   "player": "Nathan Llaveria",
+   "detail": "replaces Simon Daroque",
+   "playerOn": "Nathan Llaveria",
+   "playerOff": "Simon Daroque",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909274",
+   "minute": 51,
+   "period": "2H",
+   "type": "penalty_goal_made",
+   "team": "home",
+   "player": "Leo Berdeu",
+   "detail": "Penalty (27-10)",
+   "playerName": "Leo Berdeu",
+   "label": "Penalty",
+   "scoreAfter": {
+    "home": 27,
+    "away": 10
+   }
+  },
+  {
+   "id": "espn-1909275",
+   "minute": 51,
+   "period": "2H",
+   "type": "substitution",
+   "team": "away",
+   "player": "Cyril Baille",
+   "detail": "replaces Rodrigue Neti",
+   "playerOn": "Cyril Baille",
+   "playerOff": "Rodrigue Neti",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909277",
+   "minute": 51,
+   "period": "2H",
+   "type": "substitution",
+   "team": "away",
+   "player": "Benjamin Bertrand",
+   "detail": "replaces Thomas Lacombre",
+   "playerOn": "Benjamin Bertrand",
+   "playerOff": "Thomas Lacombre",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909279",
+   "minute": 51,
+   "period": "2H",
+   "type": "substitution",
+   "team": "away",
+   "player": "Dorian Aldegheri",
+   "detail": "replaces Paul Mallez",
+   "playerOn": "Dorian Aldegheri",
+   "playerOff": "Paul Mallez",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909281",
+   "minute": 51,
+   "period": "2H",
+   "type": "substitution",
+   "team": "away",
+   "player": "Romeo Bonnard Martin",
+   "detail": "replaces Leo Banos",
+   "playerOn": "Romeo Bonnard Martin",
+   "playerOff": "Leo Banos",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909283",
+   "minute": 56,
+   "period": "2H",
+   "type": "substitution",
+   "team": "home",
+   "player": "Jerome Rey",
+   "detail": "replaces Thomas Moukoro",
+   "playerOn": "Jerome Rey",
+   "playerOff": "Thomas Moukoro",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909285",
+   "minute": 56,
+   "period": "2H",
+   "type": "substitution",
+   "team": "home",
+   "player": "Camille Chat",
+   "detail": "replaces Guillaume Marchand",
+   "playerOn": "Camille Chat",
+   "playerOff": "Guillaume Marchand",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909287",
+   "minute": 56,
+   "period": "2H",
+   "type": "substitution",
+   "team": "home",
+   "player": "Matteo Nocera",
+   "detail": "replaces Irakli Aptsiauri",
+   "playerOn": "Matteo Nocera",
+   "playerOff": "Irakli Aptsiauri",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909289",
+   "minute": 56,
+   "period": "2H",
+   "type": "substitution",
+   "team": "away",
+   "player": "Mathis Castro-Ferreira",
+   "detail": "replaces Joel Merkler",
+   "playerOn": "Mathis Castro-Ferreira",
+   "playerOff": "Joel Merkler",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909306",
+   "minute": 59,
+   "period": "2H",
+   "type": "penalty_goal_made",
+   "team": "home",
+   "player": "Leo Berdeu",
+   "detail": "Penalty (30-10)",
+   "playerName": "Leo Berdeu",
+   "label": "Penalty",
+   "scoreAfter": {
+    "home": 30,
+    "away": 10
+   }
+  },
+  {
+   "id": "espn-1909307",
+   "minute": 63,
+   "period": "2H",
+   "type": "try",
+   "team": "home",
+   "player": "Beka Shvangiradze",
+   "detail": "Try (35-10)",
+   "playerName": "Beka Shvangiradze",
+   "label": "Try",
+   "scoreAfter": {
+    "home": 35,
+    "away": 10
+   }
+  },
+  {
+   "id": "espn-1909307-cm",
+   "minute": 63,
+   "period": "2H",
+   "type": "conversion_missed",
+   "team": "home",
+   "player": null,
+   "detail": "Conversion missed (inferred) (35-10)",
+   "label": "Conversion missed",
+   "inferred": true,
+   "scoreAfter": {
+    "home": 35,
+    "away": 10
+   }
+  },
+  {
+   "id": "espn-1909316",
+   "minute": 64,
+   "period": "2H",
+   "type": "substitution",
+   "team": "away",
+   "player": "Raphael Portat",
+   "detail": "replaces Jack Willis",
+   "playerOn": "Raphael Portat",
+   "playerOff": "Jack Willis",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909311",
+   "minute": 65,
+   "period": "2H",
+   "type": "try",
+   "team": "away",
+   "player": "Matias Remue",
+   "detail": "Try (35-15)",
+   "playerName": "Matias Remue",
+   "label": "Try",
+   "scoreAfter": {
+    "home": 35,
+    "away": 15
+   }
+  },
+  {
+   "id": "espn-1909311-cm",
+   "minute": 65,
+   "period": "2H",
+   "type": "conversion_missed",
+   "team": "away",
+   "player": null,
+   "detail": "Conversion missed (inferred) (35-15)",
+   "label": "Conversion missed",
+   "inferred": true,
+   "scoreAfter": {
+    "home": 35,
+    "away": 15
+   }
+  },
+  {
+   "id": "espn-1909318",
+   "minute": 66,
+   "period": "2H",
+   "type": "substitution",
+   "team": "home",
+   "player": "Dylan Cretin",
+   "detail": "replaces Antoine Deliance",
+   "playerOn": "Dylan Cretin",
+   "playerOff": "Antoine Deliance",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909320",
+   "minute": 66,
+   "period": "2H",
+   "type": "substitution",
+   "team": "home",
+   "player": "Charlie Cassang",
+   "detail": "replaces Baptiste Couilloud",
+   "playerOn": "Charlie Cassang",
+   "playerOff": "Baptiste Couilloud",
+   "label": "Substitution"
+  },
+  {
+   "id": "espn-1909326",
+   "minute": 68,
+   "period": "2H",
+   "type": "try",
+   "team": "away",
+   "player": "Celian Pouzelgues",
+   "detail": "Try (35-20)",
+   "playerName": "Celian Pouzelgues",
+   "label": "Try",
+   "scoreAfter": {
+    "home": 35,
+    "away": 20
+   }
+  },
+  {
+   "id": "espn-1909327",
+   "minute": 69,
+   "period": "2H",
+   "type": "conversion_made",
+   "team": "away",
+   "player": "Lucien Richardis",
+   "detail": "Conversion (35-22)",
+   "playerName": "Lucien Richardis",
+   "label": "Conversion",
+   "scoreAfter": {
+    "home": 35,
+    "away": 22
+   }
   }
  ],
  "score_source": "espn_scoreboard",
  "score": {
-  "home": 24,
-  "away": 10
+  "home": 35,
+  "away": 22
  },
  "plays_summed": {
-  "home": 24,
-  "away": 10
+  "home": 35,
+  "away": 22
  }
 }
