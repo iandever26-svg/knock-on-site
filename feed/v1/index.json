@@ -1,70 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "generatedAt": "2026-11-07T08:43:11+00:00",
-  "updatedAt": "2026-11-07T08:43:11+00:00",
+  "generatedAt": "2026-12-05T18:59:44+00:00",
+  "updatedAt": "2026-12-05T18:59:44+00:00",
   "standings": true,
   "standingsUpdatedAt": "2026-10-31T21:50:56+00:00",
   "matches": [
-    {
-      "match_id": "top14-2026-11-28-bay-cas",
-      "kickoff": "2026-11-28T16:35:00+01:00",
-      "score": false,
-      "scoreUpdatedAt": null,
-      "lineup": false,
-      "lineupUpdatedAt": null,
-      "events": true,
-      "eventsUpdatedAt": "2026-11-28T17:32:37.142Z"
-    },
-    {
-      "match_id": "top14-2026-11-28-lro-per",
-      "kickoff": "2026-11-28T16:35:00+01:00",
-      "score": false,
-      "scoreUpdatedAt": null,
-      "lineup": false,
-      "lineupUpdatedAt": null,
-      "events": true,
-      "eventsUpdatedAt": "2026-11-28T17:51:14.606Z"
-    },
-    {
-      "match_id": "top14-2026-11-28-lyo-tou",
-      "kickoff": "2026-11-28T21:00:00+01:00",
-      "score": false,
-      "scoreUpdatedAt": null,
-      "lineup": false,
-      "lineupUpdatedAt": null,
-      "events": true,
-      "eventsUpdatedAt": "2026-11-28T22:08:48.845Z"
-    },
-    {
-      "match_id": "top14-2026-11-28-rac-pau",
-      "kickoff": "2026-11-28T16:35:00+01:00",
-      "score": false,
-      "scoreUpdatedAt": null,
-      "lineup": false,
-      "lineupUpdatedAt": null,
-      "events": true,
-      "eventsUpdatedAt": "2026-11-28T17:51:14.606Z"
-    },
-    {
-      "match_id": "top14-2026-11-28-sfp-van",
-      "kickoff": "2026-11-28T16:35:00+01:00",
-      "score": false,
-      "scoreUpdatedAt": null,
-      "lineup": false,
-      "lineupUpdatedAt": null,
-      "events": true,
-      "eventsUpdatedAt": "2026-11-28T17:32:37.142Z"
-    },
-    {
-      "match_id": "top14-2026-11-28-ubb-mon",
-      "kickoff": "2026-11-28T14:30:00+01:00",
-      "score": false,
-      "scoreUpdatedAt": null,
-      "lineup": false,
-      "lineupUpdatedAt": null,
-      "events": true,
-      "eventsUpdatedAt": "2026-11-28T15:30:55.841Z"
-    },
     {
       "match_id": "urc-2026-09-25-ben-dra",
       "kickoff": "2026-09-25T19:45:00+01:00",
@@ -464,6 +404,146 @@
       "lineupUpdatedAt": "2026-10-30T14:16:32+00:00",
       "events": true,
       "eventsUpdatedAt": "2026-10-31T14:49:00+00:00"
+    },
+    {
+      "match_id": "urc-2026-12-04-edi-dra",
+      "kickoff": "2026-12-04T19:45:00+00:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": false,
+      "eventsUpdatedAt": null
+    },
+    {
+      "match_id": "urc-2026-12-04-osp-lei",
+      "kickoff": "2026-12-04T19:45:00+00:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": false,
+      "eventsUpdatedAt": null
+    },
+    {
+      "match_id": "urc-2026-12-05-car-uls",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "score": true,
+      "scoreUpdatedAt": "2026-12-05T18:59:43+00:00",
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": true,
+      "eventsUpdatedAt": "2026-12-05T18:59:44+00:00"
+    },
+    {
+      "match_id": "urc-2026-12-05-gla-ben",
+      "kickoff": "2026-12-05T19:45:00+00:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": false,
+      "eventsUpdatedAt": null
+    },
+    {
+      "match_id": "urc-2026-12-05-lio-bul",
+      "kickoff": "2026-12-05T12:30:00+00:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": true,
+      "eventsUpdatedAt": "2026-12-05T18:59:43+00:00"
+    },
+    {
+      "match_id": "urc-2026-12-05-sca-con",
+      "kickoff": "2026-12-05T17:15:00+00:00",
+      "score": true,
+      "scoreUpdatedAt": "2026-12-05T18:59:43+00:00",
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": true,
+      "eventsUpdatedAt": "2026-12-05T18:59:44+00:00"
+    },
+    {
+      "match_id": "urc-2026-12-05-sha-sto",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "score": true,
+      "scoreUpdatedAt": "2026-12-05T18:59:43+00:00",
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": true,
+      "eventsUpdatedAt": "2026-12-05T18:59:44+00:00"
+    },
+    {
+      "match_id": "urc-2026-12-05-zeb-mun",
+      "kickoff": "2026-12-05T19:45:00+00:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": false,
+      "eventsUpdatedAt": null
+    },
+    {
+      "match_id": "top14-2026-11-28-bay-cas",
+      "kickoff": "2026-11-28T16:35:00+01:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": true,
+      "eventsUpdatedAt": "2026-11-28T17:32:37.142Z"
+    },
+    {
+      "match_id": "top14-2026-11-28-lro-per",
+      "kickoff": "2026-11-28T16:35:00+01:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": true,
+      "eventsUpdatedAt": "2026-11-28T17:51:14.606Z"
+    },
+    {
+      "match_id": "top14-2026-11-28-lyo-tou",
+      "kickoff": "2026-11-28T21:00:00+01:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": true,
+      "eventsUpdatedAt": "2026-11-28T22:08:48.845Z"
+    },
+    {
+      "match_id": "top14-2026-11-28-rac-pau",
+      "kickoff": "2026-11-28T16:35:00+01:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": true,
+      "eventsUpdatedAt": "2026-11-28T17:51:14.606Z"
+    },
+    {
+      "match_id": "top14-2026-11-28-sfp-van",
+      "kickoff": "2026-11-28T16:35:00+01:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": true,
+      "eventsUpdatedAt": "2026-11-28T17:32:37.142Z"
+    },
+    {
+      "match_id": "top14-2026-11-28-ubb-mon",
+      "kickoff": "2026-11-28T14:30:00+01:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": true,
+      "eventsUpdatedAt": "2026-11-28T15:30:55.841Z"
     }
   ]
 }

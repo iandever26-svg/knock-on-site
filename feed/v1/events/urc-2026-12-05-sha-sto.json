@@ -1,0 +1,511 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-05-sha-sto",
+  "matchId": "urc-2026-12-05-sha-sto",
+  "updated_at": "2026-12-05T18:59:44+00:00",
+  "final": true,
+  "scores_verified": true,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604075/competitions/604075/plays",
+      "fetched_at": "2026-12-05T18:59:44+00:00",
+      "espn_event_id": "604075",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1910463",
+      "minute": 4,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Zekhethelo Siyaya",
+      "detail": "Try (5-0)",
+      "playerName": "Zekhethelo Siyaya",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 5,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1910464",
+      "minute": 5,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Bradley Davids",
+      "detail": "Conversion (7-0)",
+      "playerName": "Bradley Davids",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 7,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1910473",
+      "minute": 9,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Vincent Tshituka",
+      "detail": "Try (12-0)",
+      "playerName": "Vincent Tshituka",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 12,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1910474",
+      "minute": 10,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Bradley Davids",
+      "detail": "Conversion (14-0)",
+      "playerName": "Bradley Davids",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 14,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1910487",
+      "minute": 17,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "JJ Kotze",
+      "detail": "Try (14-5)",
+      "playerName": "JJ Kotze",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 14,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1910488",
+      "minute": 18,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Yaqeen Ahmed",
+      "detail": "Conversion (14-7)",
+      "playerName": "Yaqeen Ahmed",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 14,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1910501",
+      "minute": 24,
+      "period": "1H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Eduan Swart",
+      "detail": "replaces Ethan Bester",
+      "playerOn": "Eduan Swart",
+      "playerOff": "Ethan Bester",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910510",
+      "minute": 31,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Mfundo Ndhlovu",
+      "detail": "Try (14-12)",
+      "playerName": "Mfundo Ndhlovu",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 14,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1910510-cm",
+      "minute": 31,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "away",
+      "player": null,
+      "detail": "Conversion missed (inferred) (14-12)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 14,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1910516",
+      "minute": 33,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Edwill van der Merwe",
+      "detail": "Try (19-12)",
+      "playerName": "Edwill van der Merwe",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 19,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1910517",
+      "minute": 34,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Bradley Davids",
+      "detail": "Conversion (21-12)",
+      "playerName": "Bradley Davids",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 21,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1910557",
+      "minute": 42,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Vincent Tshituka",
+      "detail": "Try (26-12)",
+      "playerName": "Vincent Tshituka",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 26,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1910559",
+      "minute": 43,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Bradley Davids",
+      "detail": "Conversion (28-12)",
+      "playerName": "Bradley Davids",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 28,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1910584",
+      "minute": 50,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Wandisile Simelane",
+      "detail": "replaces Seabelo Senatla",
+      "playerOn": "Wandisile Simelane",
+      "playerOff": "Seabelo Senatla",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910590",
+      "minute": 50,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Nemo Roelofse",
+      "detail": "replaces Cameron Dawson",
+      "playerOn": "Nemo Roelofse",
+      "playerOff": "Cameron Dawson",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910592",
+      "minute": 50,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Vincent Koch",
+      "detail": "replaces Hanro Jacobs",
+      "playerOn": "Vincent Koch",
+      "playerOff": "Hanro Jacobs",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910632",
+      "minute": 54,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Manu Tshituka",
+      "detail": "replaces Nick Hatton",
+      "playerOn": "Manu Tshituka",
+      "playerOff": "Nick Hatton",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910627",
+      "minute": 54,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Connor Evans",
+      "detail": "replaces Adre Smith",
+      "playerOn": "Connor Evans",
+      "playerOff": "Adre Smith",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910607",
+      "minute": 54,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Ivan van Zyl",
+      "detail": "replaces Bradley Davids",
+      "playerOn": "Ivan van Zyl",
+      "playerOff": "Bradley Davids",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910611",
+      "minute": 54,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Jordan Hendrikse",
+      "detail": "replaces Jaden Hendrikse",
+      "playerOn": "Jordan Hendrikse",
+      "playerOff": "Jaden Hendrikse",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910613",
+      "minute": 54,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Darrien Landsberg",
+      "detail": "replaces Emile van Heerden",
+      "playerOn": "Darrien Landsberg",
+      "playerOff": "Emile van Heerden",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910641",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Sazi Sandi",
+      "detail": "replaces Neethling Fouche",
+      "playerOn": "Sazi Sandi",
+      "playerOff": "Neethling Fouche",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910643",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Vernon Paulo",
+      "detail": "replaces JJ Kotze",
+      "playerOn": "Vernon Paulo",
+      "playerOff": "JJ Kotze",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910645",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Olly Reid",
+      "detail": "replaces Vernon Matongo",
+      "playerOn": "Olly Reid",
+      "playerOff": "Vernon Matongo",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910659",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Ruan Ackermann",
+      "detail": "replaces Keke Morabe",
+      "playerOn": "Ruan Ackermann",
+      "playerOff": "Keke Morabe",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910673",
+      "minute": 62,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Andre Warner",
+      "detail": "replaces Haashim Pead",
+      "playerOn": "Andre Warner",
+      "playerOff": "Haashim Pead",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910690",
+      "minute": 64,
+      "period": "2H",
+      "type": "yellow_card",
+      "team": "home",
+      "player": "Litelihle Bester",
+      "detail": "Yellow card (28-12)",
+      "playerName": "Litelihle Bester",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 28,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1910692",
+      "minute": 65,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Louw Nel",
+      "detail": "Try (28-17)",
+      "playerName": "Louw Nel",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 28,
+        "away": 17
+      }
+    },
+    {
+      "id": "espn-1910692-cm",
+      "minute": 65,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "away",
+      "player": null,
+      "detail": "Conversion missed (inferred) (28-17)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 28,
+        "away": 17
+      }
+    },
+    {
+      "id": "espn-1910754",
+      "minute": 71,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Phepsi Buthelezi",
+      "detail": "Try (33-17)",
+      "playerName": "Phepsi Buthelezi",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 33,
+        "away": 17
+      }
+    },
+    {
+      "id": "espn-1910757",
+      "minute": 72,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Jordan Hendrikse",
+      "detail": "Conversion (35-17)",
+      "playerName": "Jordan Hendrikse",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 35,
+        "away": 17
+      }
+    },
+    {
+      "id": "espn-1910787",
+      "minute": 72,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Murray Koster",
+      "detail": "replaces Jurenzo Julius",
+      "playerOn": "Murray Koster",
+      "playerOff": "Jurenzo Julius",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910858",
+      "minute": 72,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Gary Porter",
+      "detail": "replaces JD Schickerling",
+      "playerOn": "Gary Porter",
+      "playerOff": "JD Schickerling",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910782",
+      "minute": 74,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Olly Reid",
+      "detail": "Try (35-22)",
+      "playerName": "Olly Reid",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 35,
+        "away": 22
+      }
+    },
+    {
+      "id": "espn-1910792",
+      "minute": 75,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Yaqeen Ahmed",
+      "detail": "Conversion (35-24)",
+      "playerName": "Yaqeen Ahmed",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 35,
+        "away": 24
+      }
+    },
+    {
+      "id": "espn-1910850",
+      "minute": 81,
+      "period": "2H",
+      "type": "penalty_goal_made",
+      "team": "home",
+      "player": "Jordan Hendrikse",
+      "detail": "Penalty (38-24)",
+      "playerName": "Jordan Hendrikse",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 38,
+        "away": 24
+      }
+    }
+  ]
+}

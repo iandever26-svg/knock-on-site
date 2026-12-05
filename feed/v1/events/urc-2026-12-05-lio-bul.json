@@ -1,0 +1,618 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-05-lio-bul",
+  "matchId": "urc-2026-12-05-lio-bul",
+  "updated_at": "2026-12-05T18:59:43+00:00",
+  "final": true,
+  "scores_verified": true,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604074/competitions/604074/plays",
+      "fetched_at": "2026-12-05T18:59:43+00:00",
+      "espn_event_id": "604074",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1910333",
+      "minute": 2,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Hanro Liebenberg",
+      "detail": "Try (0-5)",
+      "playerName": "Hanro Liebenberg",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 0,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1910334",
+      "minute": 3,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Curwin Bosch",
+      "detail": "Conversion (0-7)",
+      "playerName": "Curwin Bosch",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 0,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1910335",
+      "minute": 6,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "PJ Botha",
+      "detail": "Try (5-7)",
+      "playerName": "PJ Botha",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 5,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1910336",
+      "minute": 7,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Boeta Chamberlain",
+      "detail": "Conversion (7-7)",
+      "playerName": "Boeta Chamberlain",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 7,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1910337",
+      "minute": 13,
+      "period": "1H",
+      "type": "penalty_goal_made",
+      "team": "away",
+      "player": "Curwin Bosch",
+      "detail": "Penalty (7-10)",
+      "playerName": "Curwin Bosch",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 7,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1910338",
+      "minute": 21,
+      "period": "1H",
+      "type": "penalty_goal_made",
+      "team": "home",
+      "player": "Boeta Chamberlain",
+      "detail": "Penalty (10-10)",
+      "playerName": "Boeta Chamberlain",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 10,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1910339",
+      "minute": 29,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Ethan Adams",
+      "detail": "Try (15-10)",
+      "playerName": "Ethan Adams",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 15,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1910339-cm",
+      "minute": 29,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (15-10)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 15,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1910340",
+      "minute": 33,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Hanro Liebenberg",
+      "detail": "Try (15-15)",
+      "playerName": "Hanro Liebenberg",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 15,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1910341",
+      "minute": 34,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Curwin Bosch",
+      "detail": "Conversion (15-17)",
+      "playerName": "Curwin Bosch",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 15,
+        "away": 17
+      }
+    },
+    {
+      "id": "espn-1910343",
+      "minute": 34,
+      "period": "1H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Asad Moos",
+      "detail": "replaces Nico Steyn",
+      "playerOn": "Asad Moos",
+      "playerOff": "Nico Steyn",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910344",
+      "minute": 34,
+      "period": "1H",
+      "type": "substitution",
+      "team": "home",
+      "player": null,
+      "detail": "replaces Nico Steyn",
+      "playerOff": "Nico Steyn",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910345",
+      "minute": 36,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Dylan Maart",
+      "detail": "Try (15-22)",
+      "playerName": "Dylan Maart",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 15,
+        "away": 22
+      }
+    },
+    {
+      "id": "espn-1910345-cm",
+      "minute": 36,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "away",
+      "player": null,
+      "detail": "Conversion missed (inferred) (15-22)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 15,
+        "away": 22
+      }
+    },
+    {
+      "id": "espn-1910351",
+      "minute": 40,
+      "period": "1H",
+      "type": "yellow_card",
+      "team": "away",
+      "player": "Ruan Vermaak",
+      "detail": "Yellow card (15-22)",
+      "playerName": "Ruan Vermaak",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 15,
+        "away": 22
+      }
+    },
+    {
+      "id": "espn-1910348",
+      "minute": 41,
+      "period": "1H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Hakeem Kunene",
+      "detail": "replaces Cheswill Jooste",
+      "playerOn": "Hakeem Kunene",
+      "playerOff": "Cheswill Jooste",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910352",
+      "minute": 41,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Nico Steyn",
+      "detail": "replaces Asad Moos",
+      "playerOn": "Nico Steyn",
+      "playerOff": "Asad Moos",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910355",
+      "minute": 42,
+      "period": "2H",
+      "type": "penalty_goal_made",
+      "team": "away",
+      "player": "Curwin Bosch",
+      "detail": "Penalty (15-25)",
+      "playerName": "Curwin Bosch",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 15,
+        "away": 25
+      }
+    },
+    {
+      "id": "espn-1910361",
+      "minute": 52,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Kelly Mpeku",
+      "detail": "Try (20-25)",
+      "playerName": "Kelly Mpeku",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 20,
+        "away": 25
+      }
+    },
+    {
+      "id": "espn-1910362",
+      "minute": 53,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Boeta Chamberlain",
+      "detail": "Conversion (22-25)",
+      "playerName": "Boeta Chamberlain",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 22,
+        "away": 25
+      }
+    },
+    {
+      "id": "espn-1910363",
+      "minute": 58,
+      "period": "2H",
+      "type": "penalty_goal_made",
+      "team": "home",
+      "player": "Boeta Chamberlain",
+      "detail": "Penalty (25-25)",
+      "playerName": "Boeta Chamberlain",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 25,
+        "away": 25
+      }
+    },
+    {
+      "id": "espn-1910364",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Tiaan Lange",
+      "detail": "replaces PJ Botha",
+      "playerOn": "Tiaan Lange",
+      "playerOff": "PJ Botha",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910366",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "RF Schoeman",
+      "detail": "replaces Conraad van Vuuren",
+      "playerOn": "RF Schoeman",
+      "playerOff": "Conraad van Vuuren",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910368",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "SJ Kotze",
+      "detail": "replaces Boan Venter",
+      "playerOn": "SJ Kotze",
+      "playerOff": "Boan Venter",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910377",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Bathobele Hlekani",
+      "detail": "replaces Sibabalo Qoma",
+      "playerOn": "Bathobele Hlekani",
+      "playerOff": "Sibabalo Qoma",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910385",
+      "minute": 60,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Dylan Smith",
+      "detail": "replaces Alulutho Tshakweni",
+      "playerOn": "Dylan Smith",
+      "playerOff": "Alulutho Tshakweni",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910387",
+      "minute": 60,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Khutha Mchunu",
+      "detail": "replaces Francois Klopper",
+      "playerOn": "Khutha Mchunu",
+      "playerOff": "Francois Klopper",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910389",
+      "minute": 60,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Cobus Wiese",
+      "detail": "replaces Ruan Vermaak",
+      "playerOn": "Cobus Wiese",
+      "playerOff": "Ruan Vermaak",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910382",
+      "minute": 61,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Kelly Mpeku",
+      "detail": "Try (30-25)",
+      "playerName": "Kelly Mpeku",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 30,
+        "away": 25
+      }
+    },
+    {
+      "id": "espn-1910383",
+      "minute": 62,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Boeta Chamberlain",
+      "detail": "Conversion (32-25)",
+      "playerName": "Boeta Chamberlain",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 32,
+        "away": 25
+      }
+    },
+    {
+      "id": "espn-1910391",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Nama Xaba",
+      "detail": "replaces Jeandre Rudolph",
+      "playerOn": "Nama Xaba",
+      "playerOff": "Jeandre Rudolph",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910398",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Stefan Coetzee",
+      "detail": "replaces Quan Horn",
+      "playerOn": "Stefan Coetzee",
+      "playerOff": "Quan Horn",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910395",
+      "minute": 65,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Willie le Roux",
+      "detail": "Try (32-30)",
+      "playerName": "Willie le Roux",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 32,
+        "away": 30
+      }
+    },
+    {
+      "id": "espn-1910395-cm",
+      "minute": 65,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "away",
+      "player": null,
+      "detail": "Conversion missed (inferred) (32-30)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 32,
+        "away": 30
+      }
+    },
+    {
+      "id": "espn-1910400",
+      "minute": 67,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Asad Moos",
+      "detail": "replaces Ethan Adams",
+      "playerOn": "Asad Moos",
+      "playerOff": "Ethan Adams",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910396",
+      "minute": 67,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Etienne Oosthuizen",
+      "detail": "replaces Dylan Sjoblom",
+      "playerOn": "Etienne Oosthuizen",
+      "playerOff": "Dylan Sjoblom",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910402",
+      "minute": 70,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Richard Kriel",
+      "detail": "Try (37-30)",
+      "playerName": "Richard Kriel",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 37,
+        "away": 30
+      }
+    },
+    {
+      "id": "espn-1910403",
+      "minute": 71,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Boeta Chamberlain",
+      "detail": "Conversion (39-30)",
+      "playerName": "Boeta Chamberlain",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 39,
+        "away": 30
+      }
+    },
+    {
+      "id": "espn-1910415",
+      "minute": 72,
+      "period": "2H",
+      "type": "yellow_card",
+      "team": "home",
+      "player": "Erich Cronje",
+      "detail": "Yellow card (39-30)",
+      "playerName": "Erich Cronje",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 39,
+        "away": 30
+      }
+    },
+    {
+      "id": "espn-1910408",
+      "minute": 72,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Akker van der Merwe",
+      "detail": "replaces Johan Grobbelaar",
+      "playerOn": "Akker van der Merwe",
+      "playerOff": "Johan Grobbelaar",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910418",
+      "minute": 73,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Sango Xamlashe",
+      "detail": "replaces Stedman Gans",
+      "playerOn": "Sango Xamlashe",
+      "playerOff": "Stedman Gans",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910416",
+      "minute": 75,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Sikhumbuzo Notshe",
+      "detail": "replaces Francke Horn",
+      "playerOn": "Sikhumbuzo Notshe",
+      "playerOff": "Francke Horn",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910422",
+      "minute": 77,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "PJ Botha",
+      "detail": "replaces Tiaan Lange",
+      "playerOn": "PJ Botha",
+      "playerOff": "Tiaan Lange",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1910424",
+      "minute": 79,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Keagan Johannes",
+      "detail": "replaces Paul de Wet",
+      "playerOn": "Keagan Johannes",
+      "playerOff": "Paul de Wet",
+      "label": "Substitution"
+    }
+  ]
+}
