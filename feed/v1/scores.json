@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generatedAt": "2026-12-05T18:59:44+00:00",
-  "updatedAt": "2026-12-05T18:59:44+00:00",
+  "generatedAt": "2026-12-18T21:41:30+00:00",
+  "updatedAt": "2026-12-18T21:41:30+00:00",
   "scores": [
     {
       "schema_version": "1.0.0",
@@ -1084,6 +1084,56 @@
       "latest_event_minute": 81,
       "latest_event_period": "2H",
       "latest_event_seen_at": "2026-12-05T18:59:44+00:00"
+    },
+    {
+      "schema_version": "1.0.0",
+      "match_id": "urc-2026-12-18-mun-sca",
+      "status": "live",
+      "home_score": 10,
+      "away_score": 0,
+      "clock": null,
+      "period": "2H",
+      "updated_at": "2026-12-18T21:41:07+00:00",
+      "provenance": [
+        {
+          "source_name": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261218",
+          "fetched_at": "2026-12-18T21:41:07+00:00",
+          "espn_event_id": "604081"
+        }
+      ],
+      "home_tries": 1,
+      "away_tries": 0,
+      "tries_source": "espn_events",
+      "second_half_seen_at": "2026-12-18T21:41:30+00:00",
+      "latest_event_minute": 80,
+      "latest_event_period": "2H",
+      "latest_event_seen_at": "2026-12-18T21:41:29+00:00"
+    },
+    {
+      "schema_version": "1.0.0",
+      "match_id": "urc-2026-12-18-uls-osp",
+      "status": "live",
+      "home_score": 50,
+      "away_score": 14,
+      "clock": null,
+      "period": "2H",
+      "updated_at": "2026-12-18T21:41:28+00:00",
+      "provenance": [
+        {
+          "source_name": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261218",
+          "fetched_at": "2026-12-18T21:41:28+00:00",
+          "espn_event_id": "604080"
+        }
+      ],
+      "home_tries": 8,
+      "away_tries": 2,
+      "tries_source": "espn_events",
+      "second_half_seen_at": "2026-12-18T21:41:30+00:00",
+      "latest_event_minute": 80,
+      "latest_event_period": "2H",
+      "latest_event_seen_at": "2026-12-18T21:41:29+00:00"
     }
   ]
 }

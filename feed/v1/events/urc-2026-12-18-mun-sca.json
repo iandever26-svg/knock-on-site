@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-18-mun-sca",
+  "matchId": "urc-2026-12-18-mun-sca",
+  "updated_at": "2026-12-18T21:41:29+00:00",
+  "final": true,
+  "scores_verified": true,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604081/competitions/604081/plays",
+      "fetched_at": "2026-12-18T21:41:29+00:00",
+      "espn_event_id": "604081",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1914250",
+      "minute": 8,
+      "period": "1H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Jack Aungier",
+      "detail": "replaces Kieran Brookes",
+      "playerOn": "Jack Aungier",
+      "playerOff": "Kieran Brookes",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914276",
+      "minute": 29,
+      "period": "1H",
+      "type": "yellow_card",
+      "team": "away",
+      "player": "Tom Allen",
+      "detail": "Yellow card (0-0)",
+      "playerName": "Tom Allen",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1914283",
+      "minute": 36,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Brian Gleeson",
+      "detail": "Try (5-0)",
+      "playerName": "Brian Gleeson",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 5,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1914284",
+      "minute": 37,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "JJ Hanrahan",
+      "detail": "Conversion (7-0)",
+      "playerName": "JJ Hanrahan",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 7,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1914294",
+      "minute": 40,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Joe Apikotoa",
+      "detail": "replaces Archer Holz",
+      "playerOn": "Joe Apikotoa",
+      "playerOff": "Archer Holz",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914292",
+      "minute": 41,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Fineen Wycherley",
+      "detail": "replaces Edwin Edogbo",
+      "playerOn": "Fineen Wycherley",
+      "playerOff": "Edwin Edogbo",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914314",
+      "minute": 48,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "John McKee",
+      "detail": "replaces Ryan Elias",
+      "playerOn": "John McKee",
+      "playerOff": "Ryan Elias",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914318",
+      "minute": 48,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Archie Hughes",
+      "detail": "replaces Gareth Davies",
+      "playerOn": "Archie Hughes",
+      "playerOff": "Gareth Davies",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914320",
+      "minute": 48,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Josh Morse",
+      "detail": "replaces Corey Domachowski",
+      "playerOn": "Josh Morse",
+      "playerOff": "Corey Domachowski",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914338",
+      "minute": 53,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Jeremy Loughman",
+      "detail": "replaces Josh Wycherley",
+      "playerOn": "Jeremy Loughman",
+      "playerOff": "Josh Wycherley",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914370",
+      "minute": 61,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Tom Farrell",
+      "detail": "replaces Dan Kelly",
+      "playerOn": "Tom Farrell",
+      "playerOff": "Dan Kelly",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914375",
+      "minute": 61,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Gavin Coombes",
+      "detail": "replaces Brian Gleeson",
+      "playerOn": "Gavin Coombes",
+      "playerOff": "Brian Gleeson",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914390",
+      "minute": 63,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Dan Davis",
+      "detail": "replaces Josh MacLeod",
+      "playerOn": "Dan Davis",
+      "playerOff": "Josh MacLeod",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914394",
+      "minute": 66,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Alex Kendellen",
+      "detail": "replaces John Hodnett",
+      "playerOn": "Alex Kendellen",
+      "playerOff": "John Hodnett",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914407",
+      "minute": 68,
+      "period": "2H",
+      "type": "yellow_card",
+      "team": "away",
+      "player": "Ioan Jones",
+      "detail": "Yellow card (7-0)",
+      "playerName": "Ioan Jones",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 7,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1914413",
+      "minute": 69,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Gabriel Cahsay",
+      "detail": "replaces Will Evans",
+      "playerOn": "Gabriel Cahsay",
+      "playerOff": "Will Evans",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914440",
+      "minute": 73,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Johnny Williams",
+      "detail": "replaces Joe Hawkins",
+      "playerOn": "Johnny Williams",
+      "playerOff": "Joe Hawkins",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914435",
+      "minute": 77,
+      "period": "2H",
+      "type": "penalty_goal_made",
+      "team": "home",
+      "player": "JJ Hanrahan",
+      "detail": "Penalty (10-0)",
+      "playerName": "JJ Hanrahan",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 10,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1914442",
+      "minute": 77,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Max Clein",
+      "detail": "replaces Diarmuid Barron",
+      "playerOn": "Max Clein",
+      "playerOff": "Diarmuid Barron",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914450",
+      "minute": 80,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Jake O'Riordan",
+      "detail": "replaces Craig Casey",
+      "playerOn": "Jake O'Riordan",
+      "playerOff": "Craig Casey",
+      "label": "Substitution"
+    }
+  ]
+}

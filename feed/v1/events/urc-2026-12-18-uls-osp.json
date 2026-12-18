@@ -1,0 +1,511 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-18-uls-osp",
+  "matchId": "urc-2026-12-18-uls-osp",
+  "updated_at": "2026-12-18T21:41:29+00:00",
+  "final": true,
+  "scores_verified": true,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604080/competitions/604080/plays",
+      "fetched_at": "2026-12-18T21:41:29+00:00",
+      "espn_event_id": "604080",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1914248",
+      "minute": 4,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Harri Wilde",
+      "detail": "Try (0-5)",
+      "playerName": "Harri Wilde",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 0,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1914249",
+      "minute": 4,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Harri Wilde",
+      "detail": "Conversion (0-7)",
+      "playerName": "Harri Wilde",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 0,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914257",
+      "minute": 27,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Jude Postlethwaite",
+      "detail": "Try (5-7)",
+      "playerName": "Jude Postlethwaite",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 5,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914260",
+      "minute": 28,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Jack Murphy",
+      "detail": "Conversion (7-7)",
+      "playerName": "Jack Murphy",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 7,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914272",
+      "minute": 33,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Jacob Stockdale",
+      "detail": "Try (12-7)",
+      "playerName": "Jacob Stockdale",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 12,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914273",
+      "minute": 33,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Jack Murphy",
+      "detail": "Conversion (14-7)",
+      "playerName": "Jack Murphy",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 14,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914285",
+      "minute": 43,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "James McNabney",
+      "detail": "Try (19-7)",
+      "playerName": "James McNabney",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 19,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914285-cm",
+      "minute": 43,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (19-7)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 19,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914282",
+      "minute": 45,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Tom Stewart",
+      "detail": "Try (24-7)",
+      "playerName": "Tom Stewart",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 24,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914282-cm",
+      "minute": 45,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (24-7)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 24,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914286",
+      "minute": 45,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Nathan Doak",
+      "detail": "Try (29-7)",
+      "playerName": "Nathan Doak",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 29,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914287",
+      "minute": 46,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Jack Murphy",
+      "detail": "Conversion (31-7)",
+      "playerName": "Jack Murphy",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 31,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914298",
+      "minute": 47,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Daniel Hawkshaw",
+      "detail": "replaces Jude Postlethwaite",
+      "playerOn": "Daniel Hawkshaw",
+      "playerOff": "Jude Postlethwaite",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914300",
+      "minute": 50,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Mike Lowry",
+      "detail": "Try (36-7)",
+      "playerName": "Mike Lowry",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 36,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914301",
+      "minute": 51,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Jack Murphy",
+      "detail": "Conversion (38-7)",
+      "playerName": "Jack Murphy",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 38,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914304",
+      "minute": 51,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Ben Warren",
+      "detail": "replaces Kian Hire",
+      "playerOn": "Ben Warren",
+      "playerOff": "Kian Hire",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914306",
+      "minute": 51,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Lewis Lloyd",
+      "detail": "replaces Efan Daniel",
+      "playerOn": "Lewis Lloyd",
+      "playerOff": "Efan Daniel",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914308",
+      "minute": 51,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Garyn Phillips",
+      "detail": "replaces Cameron Jones",
+      "playerOn": "Garyn Phillips",
+      "playerOff": "Cameron Jones",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914310",
+      "minute": 51,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Harri Deaves",
+      "detail": "replaces Morgan Morse",
+      "playerOn": "Harri Deaves",
+      "playerOff": "Morgan Morse",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914302",
+      "minute": 52,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Jake Flannery",
+      "detail": "replaces Stuart McCloskey",
+      "playerOn": "Jake Flannery",
+      "playerOff": "Stuart McCloskey",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914324",
+      "minute": 57,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Eric O'Sullivan",
+      "detail": "replaces Tom O'Toole",
+      "playerOn": "Eric O'Sullivan",
+      "playerOff": "Tom O'Toole",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914328",
+      "minute": 57,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Scott Wilson",
+      "detail": "replaces Keynan Knox",
+      "playerOn": "Scott Wilson",
+      "playerOff": "Keynan Knox",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914330",
+      "minute": 57,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Ben Donnell",
+      "detail": "replaces Eli Snyman",
+      "playerOn": "Ben Donnell",
+      "playerOff": "Eli Snyman",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914335",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Matthew Devine",
+      "detail": "replaces Nathan Doak",
+      "playerOn": "Matthew Devine",
+      "playerOff": "Nathan Doak",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914344",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Ben Roberts",
+      "detail": "replaces Huw Sutton",
+      "playerOn": "Ben Roberts",
+      "playerOff": "Huw Sutton",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914343",
+      "minute": 61,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Nick Timoney",
+      "detail": "Try (43-7)",
+      "playerName": "Nick Timoney",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 43,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914343-cm",
+      "minute": 61,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (43-7)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 43,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914350",
+      "minute": 62,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Bryn Ward",
+      "detail": "replaces David McCann",
+      "playerOn": "Bryn Ward",
+      "playerOff": "David McCann",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914373",
+      "minute": 63,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Morgan Morse",
+      "detail": "replaces Ross Moriarty",
+      "playerOn": "Morgan Morse",
+      "playerOff": "Ross Moriarty",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914364",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Harri Williams",
+      "detail": "replaces Luke Davies",
+      "playerOn": "Harri Williams",
+      "playerOff": "Luke Davies",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914379",
+      "minute": 66,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Henry Walker",
+      "detail": "replaces Tom Stewart",
+      "playerOn": "Henry Walker",
+      "playerOff": "Tom Stewart",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914401",
+      "minute": 67,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "James McNabney",
+      "detail": "Try (48-7)",
+      "playerName": "James McNabney",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 48,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914402",
+      "minute": 68,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Jack Murphy",
+      "detail": "Conversion (50-7)",
+      "playerName": "Jack Murphy",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 50,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914403",
+      "minute": 72,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Lawson Creighton",
+      "detail": "replaces Iestyn Hopkins",
+      "playerOn": "Lawson Creighton",
+      "playerOff": "Iestyn Hopkins",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914416",
+      "minute": 79,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Keiran Williams",
+      "detail": "Try (50-12)",
+      "playerName": "Keiran Williams",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 50,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1914418",
+      "minute": 80,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Harri Wilde",
+      "detail": "Conversion (50-14)",
+      "playerName": "Harri Wilde",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 50,
+        "away": 14
+      }
+    }
+  ]
+}
