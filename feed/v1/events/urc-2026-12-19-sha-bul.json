@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-19-sha-bul",
+  "matchId": "urc-2026-12-19-sha-bul",
+  "updated_at": "2026-12-19T19:16:18+00:00",
+  "final": false,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604085/competitions/604085/plays",
+      "fetched_at": "2026-12-19T19:16:18+00:00",
+      "espn_event_id": "604085",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1915508",
+      "minute": 2,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Marcell Coetzee",
+      "detail": "Try (0-5)",
+      "playerName": "Marcell Coetzee",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 0,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1915509",
+      "minute": 3,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Curwin Bosch",
+      "detail": "Conversion (0-7)",
+      "playerName": "Curwin Bosch",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 0,
+        "away": 7
+      }
+    }
+  ]
+}

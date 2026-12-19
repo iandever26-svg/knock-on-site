@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generatedAt": "2026-12-19T15:38:26+00:00",
-  "updatedAt": "2026-12-19T15:38:26+00:00",
+  "generatedAt": "2026-12-19T19:16:19+00:00",
+  "updatedAt": "2026-12-19T19:16:19+00:00",
   "scores": [
     {
       "schema_version": "1.0.0",
@@ -1139,50 +1139,100 @@
       "schema_version": "1.0.0",
       "match_id": "urc-2026-12-19-car-dra",
       "status": "live",
-      "home_score": 7,
-      "away_score": 8,
-      "clock": null,
-      "period": "1H",
-      "updated_at": "2026-12-19T15:38:03+00:00",
-      "provenance": [
-        {
-          "source_name": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261219",
-          "fetched_at": "2026-12-19T15:38:03+00:00",
-          "espn_event_id": "604084"
-        }
-      ],
-      "home_tries": 1,
-      "away_tries": 1,
-      "tries_source": "espn_events",
-      "latest_event_minute": 25,
-      "latest_event_period": "1H",
-      "latest_event_seen_at": "2026-12-19T15:38:25+00:00"
-    },
-    {
-      "schema_version": "1.0.0",
-      "match_id": "urc-2026-12-19-sto-lio",
-      "status": "live",
-      "home_score": 50,
+      "home_score": 26,
       "away_score": 15,
       "clock": null,
       "period": "2H",
-      "updated_at": "2026-12-19T15:38:24+00:00",
+      "updated_at": "2026-12-19T19:16:16+00:00",
       "provenance": [
         {
           "source_name": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261219",
-          "fetched_at": "2026-12-19T15:38:24+00:00",
-          "espn_event_id": "604083"
+          "fetched_at": "2026-12-19T19:16:16+00:00",
+          "espn_event_id": "604084"
+        }
+      ],
+      "home_tries": 4,
+      "away_tries": 2,
+      "tries_source": "espn_events",
+      "second_half_seen_at": "2026-12-19T19:16:19+00:00",
+      "latest_event_minute": 81,
+      "latest_event_period": "2H",
+      "latest_event_seen_at": "2026-12-19T19:16:18+00:00"
+    },
+    {
+      "schema_version": "1.0.0",
+      "match_id": "urc-2026-12-19-lei-gla",
+      "status": "live",
+      "home_score": 39,
+      "away_score": 14,
+      "clock": null,
+      "period": "2H",
+      "updated_at": "2026-12-19T19:16:16+00:00",
+      "provenance": [
+        {
+          "source_name": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261219",
+          "fetched_at": "2026-12-19T19:16:16+00:00",
+          "espn_event_id": "604086"
         }
       ],
       "home_tries": 7,
       "away_tries": 2,
       "tries_source": "espn_events",
-      "second_half_seen_at": "2026-12-19T15:38:26+00:00",
-      "latest_event_minute": 64,
+      "second_half_seen_at": "2026-12-19T19:16:19+00:00",
+      "latest_event_minute": 79,
       "latest_event_period": "2H",
-      "latest_event_seen_at": "2026-12-19T15:38:25+00:00"
+      "latest_event_seen_at": "2026-12-19T19:16:18+00:00"
+    },
+    {
+      "schema_version": "1.0.0",
+      "match_id": "urc-2026-12-19-sha-bul",
+      "status": "live",
+      "home_score": 0,
+      "away_score": 7,
+      "clock": null,
+      "period": "1H",
+      "updated_at": "2026-12-19T19:15:56+00:00",
+      "provenance": [
+        {
+          "source_name": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261219",
+          "fetched_at": "2026-12-19T19:15:56+00:00",
+          "espn_event_id": "604085"
+        }
+      ],
+      "home_tries": 0,
+      "away_tries": 1,
+      "tries_source": "espn_events",
+      "latest_event_minute": 3,
+      "latest_event_period": "1H",
+      "latest_event_seen_at": "2026-12-19T19:16:18+00:00"
+    },
+    {
+      "schema_version": "1.0.0",
+      "match_id": "urc-2026-12-19-sto-lio",
+      "status": "live",
+      "home_score": 57,
+      "away_score": 15,
+      "clock": null,
+      "period": "2H",
+      "updated_at": "2026-12-19T19:16:16+00:00",
+      "provenance": [
+        {
+          "source_name": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261219",
+          "fetched_at": "2026-12-19T19:16:16+00:00",
+          "espn_event_id": "604083"
+        }
+      ],
+      "home_tries": 8,
+      "away_tries": 2,
+      "tries_source": "espn_events",
+      "second_half_seen_at": "2026-12-19T15:38:26+00:00",
+      "latest_event_minute": 69,
+      "latest_event_period": "2H",
+      "latest_event_seen_at": "2026-12-19T19:16:17+00:00"
     },
     {
       "schema_version": "1.0.0",

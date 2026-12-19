@@ -1,0 +1,505 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-19-lei-gla",
+  "matchId": "urc-2026-12-19-lei-gla",
+  "updated_at": "2026-12-19T19:16:18+00:00",
+  "final": true,
+  "scores_verified": true,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604086/competitions/604086/plays",
+      "fetched_at": "2026-12-19T19:16:18+00:00",
+      "espn_event_id": "604086",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1915397",
+      "minute": 3,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Jimmy O'Brien",
+      "detail": "Try (5-0)",
+      "playerName": "Jimmy O'Brien",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 5,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1915397-cm",
+      "minute": 3,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (5-0)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 5,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1915409",
+      "minute": 6,
+      "period": "1H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Tavi Tuipulotu",
+      "detail": "replaces Angus Fraser",
+      "playerOn": "Tavi Tuipulotu",
+      "playerOff": "Angus Fraser",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915411",
+      "minute": 8,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Dan Sheehan",
+      "detail": "Try (10-0)",
+      "playerName": "Dan Sheehan",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 10,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1915412",
+      "minute": 9,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Sam Prendergast",
+      "detail": "Conversion (12-0)",
+      "playerName": "Sam Prendergast",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 12,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1915413",
+      "minute": 15,
+      "period": "1H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Angus Fraser",
+      "detail": "replaces Tavi Tuipulotu",
+      "playerOn": "Angus Fraser",
+      "playerOff": "Tavi Tuipulotu",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915415",
+      "minute": 20,
+      "period": "1H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Nathan McBeth",
+      "detail": "replaces Patrick Schickerling",
+      "playerOn": "Nathan McBeth",
+      "playerOff": "Patrick Schickerling",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915418",
+      "minute": 23,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Bayley Kuenzle",
+      "detail": "Try (12-5)",
+      "playerName": "Bayley Kuenzle",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 12,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1915420",
+      "minute": 24,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "George Horne",
+      "detail": "Conversion (12-7)",
+      "playerName": "George Horne",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 12,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915421",
+      "minute": 26,
+      "period": "1H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Stafford McDowall",
+      "detail": "replaces Bayley Kuenzle",
+      "playerOn": "Stafford McDowall",
+      "playerOff": "Bayley Kuenzle",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915427",
+      "minute": 32,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Jamison Gibson-Park",
+      "detail": "Try (17-7)",
+      "playerName": "Jamison Gibson-Park",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 17,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915427-cm",
+      "minute": 32,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (17-7)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 17,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915432",
+      "minute": 39,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Todd Lawlor",
+      "detail": "Try (22-7)",
+      "playerName": "Todd Lawlor",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 22,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915432-cm",
+      "minute": 39,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (22-7)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 22,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915437",
+      "minute": 47,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Max Williamson",
+      "detail": "replaces Ally Miller",
+      "playerOn": "Max Williamson",
+      "playerOff": "Ally Miller",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915439",
+      "minute": 47,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Tavi Tuipulotu",
+      "detail": "replaces Angus Fraser",
+      "playerOn": "Tavi Tuipulotu",
+      "playerOff": "Angus Fraser",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915441",
+      "minute": 47,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Gregor Hiddleston",
+      "detail": "replaces Seb Stephen",
+      "playerOn": "Gregor Hiddleston",
+      "playerOff": "Seb Stephen",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915443",
+      "minute": 47,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Zander Fagerson",
+      "detail": "replaces Murphy Walker",
+      "playerOn": "Zander Fagerson",
+      "playerOff": "Murphy Walker",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915446",
+      "minute": 55,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Alan Spicer",
+      "detail": "replaces Brian Deeny",
+      "playerOn": "Alan Spicer",
+      "playerOff": "Brian Deeny",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915448",
+      "minute": 55,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Ryan Baird",
+      "detail": "replaces Max Deegan",
+      "playerOn": "Ryan Baird",
+      "playerOff": "Max Deegan",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915450",
+      "minute": 56,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Dan Sheehan",
+      "detail": "Try (27-7)",
+      "playerName": "Dan Sheehan",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 27,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915450-cm",
+      "minute": 56,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (27-7)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 27,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915455",
+      "minute": 58,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Dan Sheehan",
+      "detail": "Try (32-7)",
+      "playerName": "Dan Sheehan",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 32,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915456",
+      "minute": 59,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Sam Prendergast",
+      "detail": "Conversion (34-7)",
+      "playerName": "Sam Prendergast",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 34,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915481",
+      "minute": 59,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Niall Smyth",
+      "detail": "replaces Thomas Clarkson",
+      "playerOn": "Niall Smyth",
+      "playerOff": "Thomas Clarkson",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915483",
+      "minute": 59,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Ciaran Mangan",
+      "detail": "replaces Garry Ringrose",
+      "playerOn": "Ciaran Mangan",
+      "playerOff": "Garry Ringrose",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915457",
+      "minute": 60,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Alex Usanov",
+      "detail": "replaces Andrew Porter",
+      "playerOn": "Alex Usanov",
+      "playerOff": "Andrew Porter",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915459",
+      "minute": 60,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Harry Byrne",
+      "detail": "replaces Sam Prendergast",
+      "playerOn": "Harry Byrne",
+      "playerOff": "Sam Prendergast",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915475",
+      "minute": 61,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Macenzzie Duncan",
+      "detail": "replaces Ruwald van der Merwe",
+      "playerOn": "Macenzzie Duncan",
+      "playerOff": "Ruwald van der Merwe",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915501",
+      "minute": 63,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Fintan Gunne",
+      "detail": "replaces Jamison Gibson-Park",
+      "playerOn": "Fintan Gunne",
+      "playerOff": "Jamison Gibson-Park",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915493",
+      "minute": 69,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Ronan Kelleher",
+      "detail": "replaces Dan Sheehan",
+      "playerOn": "Ronan Kelleher",
+      "playerOff": "Dan Sheehan",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915503",
+      "minute": 71,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Jack Oliver",
+      "detail": "replaces Josh McKay",
+      "playerOn": "Jack Oliver",
+      "playerOff": "Josh McKay",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915505",
+      "minute": 74,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Robbie Henshaw",
+      "detail": "Try (39-7)",
+      "playerName": "Robbie Henshaw",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 39,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915505-cm",
+      "minute": 74,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (39-7)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 39,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915506",
+      "minute": 78,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Kyle Rowe",
+      "detail": "Try (39-12)",
+      "playerName": "Kyle Rowe",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 39,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1915507",
+      "minute": 79,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "George Horne",
+      "detail": "Conversion (39-14)",
+      "playerName": "George Horne",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 39,
+        "away": 14
+      }
+    }
+  ]
+}

@@ -2,13 +2,14 @@
   "schema_version": "1.0.0",
   "match_id": "urc-2026-12-19-sto-lio",
   "matchId": "urc-2026-12-19-sto-lio",
-  "updated_at": "2026-12-19T15:38:25+00:00",
-  "final": false,
+  "updated_at": "2026-12-19T19:16:17+00:00",
+  "final": true,
+  "scores_verified": true,
   "provenance": [
     {
       "source_name": "espn_core_api",
       "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604083/competitions/604083/plays",
-      "fetched_at": "2026-12-19T15:38:25+00:00",
+      "fetched_at": "2026-12-19T19:16:17+00:00",
       "espn_event_id": "604083",
       "espn_league_id": 270557
     }
@@ -150,7 +151,7 @@
       }
     },
     {
-      "id": "espn-1914562",
+      "id": "espn-1914869",
       "minute": 22,
       "period": "1H",
       "type": "red_card",
@@ -405,6 +406,18 @@
       }
     },
     {
+      "id": "espn-1914851",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Haashim Pead",
+      "detail": "replaces Andre Warner",
+      "playerOn": "Haashim Pead",
+      "playerOff": "Andre Warner",
+      "label": "Substitution"
+    },
+    {
       "id": "espn-1914822",
       "minute": 58,
       "period": "2H",
@@ -447,6 +460,30 @@
       }
     },
     {
+      "id": "espn-1914847",
+      "minute": 60,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "James Schnetler",
+      "detail": "replaces Reinhard Nothnagel",
+      "playerOn": "James Schnetler",
+      "playerOff": "Reinhard Nothnagel",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914864",
+      "minute": 60,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Connor Evans",
+      "detail": "replaces JD Schickerling",
+      "playerOn": "Connor Evans",
+      "playerOff": "JD Schickerling",
+      "label": "Substitution"
+    },
+    {
       "id": "espn-1914832",
       "minute": 63,
       "period": "2H",
@@ -475,6 +512,48 @@
         "home": 50,
         "away": 15
       }
+    },
+    {
+      "id": "espn-1914838",
+      "minute": 67,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Lleyton Davids",
+      "detail": "Try (55-15)",
+      "playerName": "Lleyton Davids",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 55,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1914841",
+      "minute": 68,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Sacha Feinberg-Mngomezulu",
+      "detail": "Conversion (57-15)",
+      "playerName": "Sacha Feinberg-Mngomezulu",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 57,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1914843",
+      "minute": 69,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Jonathan Roche",
+      "detail": "replaces Lleyton Davids",
+      "playerOn": "Jonathan Roche",
+      "playerOff": "Lleyton Davids",
+      "label": "Substitution"
     }
   ]
 }
