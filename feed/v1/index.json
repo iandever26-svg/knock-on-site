@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generatedAt": "2026-12-19T19:16:19+00:00",
-  "updatedAt": "2026-12-19T19:16:19+00:00",
+  "generatedAt": "2026-12-19T22:11:49+00:00",
+  "updatedAt": "2026-12-19T22:11:49+00:00",
   "standings": true,
   "standingsUpdatedAt": "2026-10-31T21:50:56+00:00",
   "matches": [
@@ -468,12 +468,12 @@
     {
       "match_id": "urc-2026-12-19-con-edi",
       "kickoff": "2026-12-19T19:45:00+00:00",
-      "score": false,
-      "scoreUpdatedAt": null,
+      "score": true,
+      "scoreUpdatedAt": "2026-12-19T22:11:48+00:00",
       "lineup": false,
       "lineupUpdatedAt": null,
-      "events": false,
-      "eventsUpdatedAt": null
+      "events": true,
+      "eventsUpdatedAt": "2026-12-19T22:11:49+00:00"
     },
     {
       "match_id": "urc-2026-12-19-lei-gla",
@@ -489,11 +489,11 @@
       "match_id": "urc-2026-12-19-sha-bul",
       "kickoff": "2026-12-19T16:30:00+00:00",
       "score": true,
-      "scoreUpdatedAt": "2026-12-19T19:15:56+00:00",
+      "scoreUpdatedAt": "2026-12-19T22:11:48+00:00",
       "lineup": false,
       "lineupUpdatedAt": null,
       "events": true,
-      "eventsUpdatedAt": "2026-12-19T19:16:18+00:00"
+      "eventsUpdatedAt": "2026-12-19T22:11:49+00:00"
     },
     {
       "match_id": "urc-2026-12-19-sto-lio",

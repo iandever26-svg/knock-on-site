@@ -2,13 +2,14 @@
   "schema_version": "1.0.0",
   "match_id": "urc-2026-12-19-sha-bul",
   "matchId": "urc-2026-12-19-sha-bul",
-  "updated_at": "2026-12-19T19:16:18+00:00",
-  "final": false,
+  "updated_at": "2026-12-19T22:11:49+00:00",
+  "final": true,
+  "scores_verified": true,
   "provenance": [
     {
       "source_name": "espn_core_api",
       "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604085/competitions/604085/plays",
-      "fetched_at": "2026-12-19T19:16:18+00:00",
+      "fetched_at": "2026-12-19T22:11:49+00:00",
       "espn_event_id": "604085",
       "espn_league_id": 270557
     }
@@ -43,6 +44,387 @@
         "home": 0,
         "away": 7
       }
+    },
+    {
+      "id": "espn-1915514",
+      "minute": 23,
+      "period": "1H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Ivan van Zyl",
+      "detail": "replaces Jaden Hendrikse",
+      "playerOn": "Ivan van Zyl",
+      "playerOff": "Jaden Hendrikse",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915516",
+      "minute": 28,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Canan Moodie",
+      "detail": "Try (0-12)",
+      "playerName": "Canan Moodie",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 0,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1915517",
+      "minute": 29,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Curwin Bosch",
+      "detail": "Conversion (0-14)",
+      "playerName": "Curwin Bosch",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 0,
+        "away": 14
+      }
+    },
+    {
+      "id": "espn-1915528",
+      "minute": 31,
+      "period": "1H",
+      "type": "yellow_card",
+      "team": "home",
+      "player": "Fez Mbatha",
+      "detail": "Yellow card (0-14)",
+      "playerName": "Fez Mbatha",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 0,
+        "away": 14
+      }
+    },
+    {
+      "id": "espn-1915524",
+      "minute": 32,
+      "period": "1H",
+      "type": "penalty_goal_made",
+      "team": "away",
+      "player": "Curwin Bosch",
+      "detail": "Penalty (0-17)",
+      "playerName": "Curwin Bosch",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 0,
+        "away": 17
+      }
+    },
+    {
+      "id": "espn-1915526",
+      "minute": 33,
+      "period": "1H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Eduan Swart",
+      "detail": "replaces Manu Tshituka",
+      "playerOn": "Eduan Swart",
+      "playerOff": "Manu Tshituka",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915817",
+      "minute": 40,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Ox Nche",
+      "detail": "replaces Phatu Ganyane",
+      "playerOn": "Ox Nche",
+      "playerOff": "Phatu Ganyane",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915819",
+      "minute": 41,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Thomas du Toit",
+      "detail": "replaces Hanro Jacobs",
+      "playerOn": "Thomas du Toit",
+      "playerOff": "Hanro Jacobs",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915583",
+      "minute": 41,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Manu Tshituka",
+      "detail": "replaces Eduan Swart",
+      "playerOn": "Manu Tshituka",
+      "playerOff": "Eduan Swart",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915609",
+      "minute": 45,
+      "period": "2H",
+      "type": "yellow_card",
+      "team": "home",
+      "player": "Ivan van Zyl",
+      "detail": "Yellow card (0-17)",
+      "playerName": "Ivan van Zyl",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 0,
+        "away": 17
+      }
+    },
+    {
+      "id": "espn-1915821",
+      "minute": 46,
+      "period": "2H",
+      "type": "penalty_goal_made",
+      "team": "away",
+      "player": "Curwin Bosch",
+      "detail": "Penalty (0-20)",
+      "playerName": "Curwin Bosch",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 0,
+        "away": 20
+      }
+    },
+    {
+      "id": "espn-1915607",
+      "minute": 47,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Handre Pollard",
+      "detail": "replaces Curwin Bosch",
+      "playerOn": "Handre Pollard",
+      "playerOff": "Curwin Bosch",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915612",
+      "minute": 47,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Thaakir Abrahams",
+      "detail": "replaces Sebastian de Klerk",
+      "playerOn": "Thaakir Abrahams",
+      "playerOff": "Sebastian de Klerk",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915619",
+      "minute": 53,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Elrigh Louw",
+      "detail": "replaces Hanro Liebenberg",
+      "playerOn": "Elrigh Louw",
+      "playerOff": "Hanro Liebenberg",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915633",
+      "minute": 54,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Fez Mbatha",
+      "detail": "Try (5-20)",
+      "playerName": "Fez Mbatha",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 5,
+        "away": 20
+      }
+    },
+    {
+      "id": "espn-1915646",
+      "minute": 55,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Jordan Hendrikse",
+      "detail": "Conversion (7-20)",
+      "playerName": "Jordan Hendrikse",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 7,
+        "away": 20
+      }
+    },
+    {
+      "id": "espn-1915674",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Khutha Mchunu",
+      "detail": "replaces Francois Klopper",
+      "playerOn": "Khutha Mchunu",
+      "playerOff": "Francois Klopper",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915676",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Alulutho Tshakweni",
+      "detail": "replaces Gerhard Steenekamp",
+      "playerOn": "Alulutho Tshakweni",
+      "playerOff": "Gerhard Steenekamp",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915678",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Marco van Staden",
+      "detail": "replaces Marcell Coetzee",
+      "playerOn": "Marco van Staden",
+      "playerOff": "Marcell Coetzee",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915682",
+      "minute": 59,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Corne Rahl",
+      "detail": "replaces Darrien Landsberg",
+      "playerOn": "Corne Rahl",
+      "playerOff": "Darrien Landsberg",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915688",
+      "minute": 62,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Zekhethelo Siyaya",
+      "detail": "Try (12-20)",
+      "playerName": "Zekhethelo Siyaya",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 12,
+        "away": 20
+      }
+    },
+    {
+      "id": "espn-1915689",
+      "minute": 62,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Jordan Hendrikse",
+      "detail": "Conversion (14-20)",
+      "playerName": "Jordan Hendrikse",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 14,
+        "away": 20
+      }
+    },
+    {
+      "id": "espn-1915756",
+      "minute": 66,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Eduan Swart",
+      "detail": "replaces Fez Mbatha",
+      "playerOn": "Eduan Swart",
+      "playerOff": "Fez Mbatha",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915707",
+      "minute": 66,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Tinotenda Mavesere",
+      "detail": "replaces Phepsi Buthelezi",
+      "playerOn": "Tinotenda Mavesere",
+      "playerOff": "Phepsi Buthelezi",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915713",
+      "minute": 72,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Cobus Wiese",
+      "detail": "replaces Ruan Vermaak",
+      "playerOn": "Cobus Wiese",
+      "playerOff": "Ruan Vermaak",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915715",
+      "minute": 75,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Embrose Papier",
+      "detail": "replaces Paul de Wet",
+      "playerOn": "Embrose Papier",
+      "playerOff": "Paul de Wet",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915769",
+      "minute": 79,
+      "period": "2H",
+      "type": "penalty_goal_made",
+      "team": "away",
+      "player": "Handre Pollard",
+      "detail": "Penalty (14-23)",
+      "playerName": "Handre Pollard",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 14,
+        "away": 23
+      }
+    },
+    {
+      "id": "espn-1915770",
+      "minute": 79,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Hendre Stassen",
+      "detail": "replaces Jason Jenkins",
+      "playerOn": "Hendre Stassen",
+      "playerOff": "Jason Jenkins",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915772",
+      "minute": 79,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Suleiman Hartzenberg",
+      "detail": "replaces Jaco Williams",
+      "playerOn": "Suleiman Hartzenberg",
+      "playerOff": "Jaco Williams",
+      "label": "Substitution"
     }
   ]
 }

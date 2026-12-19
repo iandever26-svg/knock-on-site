@@ -1,0 +1,506 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-19-con-edi",
+  "matchId": "urc-2026-12-19-con-edi",
+  "updated_at": "2026-12-19T22:11:49+00:00",
+  "final": true,
+  "scores_verified": true,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604087/competitions/604087/plays",
+      "fetched_at": "2026-12-19T22:11:49+00:00",
+      "espn_event_id": "604087",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1915529",
+      "minute": 5,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Bundee Aki",
+      "detail": "Try (5-0)",
+      "playerName": "Bundee Aki",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 5,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1915529-cm",
+      "minute": 5,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (5-0)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 5,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1915579",
+      "minute": 12,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Eoin de Buitlear",
+      "detail": "Try (10-0)",
+      "playerName": "Eoin de Buitlear",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 10,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1915580",
+      "minute": 13,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Ciaran Frawley",
+      "detail": "Conversion (12-0)",
+      "playerName": "Ciaran Frawley",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 12,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1915599",
+      "minute": 22,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Darcy Graham",
+      "detail": "Try (12-5)",
+      "playerName": "Darcy Graham",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 12,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1915600",
+      "minute": 23,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "James Grayson",
+      "detail": "Conversion (12-7)",
+      "playerName": "James Grayson",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 12,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915614",
+      "minute": 31,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Mack Hansen",
+      "detail": "Try (17-7)",
+      "playerName": "Mack Hansen",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 17,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915614-cm",
+      "minute": 31,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (17-7)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 17,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915625",
+      "minute": 37,
+      "period": "1H",
+      "type": "yellow_card",
+      "team": "home",
+      "player": "Daniel Ryan",
+      "detail": "Yellow card (17-7)",
+      "playerName": "Daniel Ryan",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 17,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1915632",
+      "minute": 39,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Ben Vellacott",
+      "detail": "Try (17-12)",
+      "playerName": "Ben Vellacott",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 17,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1915639",
+      "minute": 40,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "James Grayson",
+      "detail": "Conversion (17-14)",
+      "playerName": "James Grayson",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 17,
+        "away": 14
+      }
+    },
+    {
+      "id": "espn-1915700",
+      "minute": 48,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Duhan van der Merwe",
+      "detail": "Try (17-19)",
+      "playerName": "Duhan van der Merwe",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 17,
+        "away": 19
+      }
+    },
+    {
+      "id": "espn-1915701",
+      "minute": 48,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "James Grayson",
+      "detail": "Conversion (17-21)",
+      "playerName": "James Grayson",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 17,
+        "away": 21
+      }
+    },
+    {
+      "id": "espn-1915722",
+      "minute": 55,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Paul Hill",
+      "detail": "replaces Ollie Blyth-Lafferty",
+      "playerOn": "Paul Hill",
+      "playerOff": "Ollie Blyth-Lafferty",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915724",
+      "minute": 55,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Grant Gilchrist",
+      "detail": "replaces Callum Hunter-Hill",
+      "playerOn": "Grant Gilchrist",
+      "playerOff": "Callum Hunter-Hill",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915741",
+      "minute": 56,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Shamus Hurley-Langton",
+      "detail": "Try (22-21)",
+      "playerName": "Shamus Hurley-Langton",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 22,
+        "away": 21
+      }
+    },
+    {
+      "id": "espn-1915727",
+      "minute": 56,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Ciaran Frawley",
+      "detail": "Conversion (24-21)",
+      "playerName": "Ciaran Frawley",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 24,
+        "away": 21
+      }
+    },
+    {
+      "id": "espn-1915748",
+      "minute": 56,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Matt Victory",
+      "detail": "replaces Eoin de Buitlear",
+      "playerOn": "Matt Victory",
+      "playerOff": "Eoin de Buitlear",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915750",
+      "minute": 56,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Francois van Wyk",
+      "detail": "replaces Billy Bohan",
+      "playerOn": "Francois van Wyk",
+      "playerOff": "Billy Bohan",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915752",
+      "minute": 56,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Sam Illo",
+      "detail": "replaces Finlay Bealham",
+      "playerOn": "Sam Illo",
+      "playerOff": "Finlay Bealham",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915754",
+      "minute": 57,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Paul Boyle",
+      "detail": "replaces Will Connors",
+      "playerOn": "Paul Boyle",
+      "playerOff": "Will Connors",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915767",
+      "minute": 62,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Darcy Graham",
+      "detail": "Try (24-26)",
+      "playerName": "Darcy Graham",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 24,
+        "away": 26
+      }
+    },
+    {
+      "id": "espn-1915758",
+      "minute": 62,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Darragh Murray",
+      "detail": "replaces Niall Murray",
+      "playerOn": "Darragh Murray",
+      "playerOff": "Niall Murray",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915774",
+      "minute": 63,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "James Grayson",
+      "detail": "Conversion (24-28)",
+      "playerName": "James Grayson",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 24,
+        "away": 28
+      }
+    },
+    {
+      "id": "espn-1915790",
+      "minute": 63,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "James Whitcombe",
+      "detail": "replaces Alec Hepburn",
+      "playerOn": "James Whitcombe",
+      "playerOff": "Alec Hepburn",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915794",
+      "minute": 63,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Henry Kesterton",
+      "detail": "replaces Riley Higgins",
+      "playerOn": "Henry Kesterton",
+      "playerOff": "Riley Higgins",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915792",
+      "minute": 63,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Ben Murphy",
+      "detail": "replaces Colm Reilly",
+      "playerOn": "Ben Murphy",
+      "playerOff": "Colm Reilly",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915799",
+      "minute": 63,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Josh Ioane",
+      "detail": "replaces Daniel Ryan",
+      "playerOn": "Josh Ioane",
+      "playerOff": "Daniel Ryan",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915836",
+      "minute": 63,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": null,
+      "detail": "replaces Daniel Ryan",
+      "playerOff": "Daniel Ryan",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915796",
+      "minute": 66,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Harry Paterson",
+      "detail": "replaces Piers O'Conor",
+      "playerOn": "Harry Paterson",
+      "playerOff": "Piers O'Conor",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915801",
+      "minute": 70,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Paul Boyle",
+      "detail": "Try (29-28)",
+      "playerName": "Paul Boyle",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 29,
+        "away": 28
+      }
+    },
+    {
+      "id": "espn-1915802",
+      "minute": 71,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Ciaran Frawley",
+      "detail": "Conversion (31-28)",
+      "playerName": "Ciaran Frawley",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 31,
+        "away": 28
+      }
+    },
+    {
+      "id": "espn-1915811",
+      "minute": 72,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Harri Morris",
+      "detail": "replaces Ewan Ashman",
+      "playerOn": "Harri Morris",
+      "playerOff": "Ewan Ashman",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915813",
+      "minute": 72,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Tom Currie",
+      "detail": "replaces Magnus Bradbury",
+      "playerOn": "Tom Currie",
+      "playerOff": "Magnus Bradbury",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915810",
+      "minute": 72,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Byron Ralston",
+      "detail": "replaces Sam Gilbert",
+      "playerOn": "Byron Ralston",
+      "playerOff": "Sam Gilbert",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1915839",
+      "minute": 72,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": null,
+      "detail": "replaces Sam Gilbert",
+      "playerOff": "Sam Gilbert",
+      "label": "Substitution"
+    }
+  ]
+}
