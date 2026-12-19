@@ -1,0 +1,480 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-19-sto-lio",
+  "matchId": "urc-2026-12-19-sto-lio",
+  "updated_at": "2026-12-19T15:38:25+00:00",
+  "final": false,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604083/competitions/604083/plays",
+      "fetched_at": "2026-12-19T15:38:25+00:00",
+      "espn_event_id": "604083",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1914534",
+      "minute": 3,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Lleyton Davids",
+      "detail": "Try (5-0)",
+      "playerName": "Lleyton Davids",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 5,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1914535",
+      "minute": 4,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Sacha Feinberg-Mngomezulu",
+      "detail": "Conversion (7-0)",
+      "playerName": "Sacha Feinberg-Mngomezulu",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 7,
+        "away": 0
+      }
+    },
+    {
+      "id": "espn-1914536",
+      "minute": 5,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Boeta Chamberlain",
+      "detail": "Try (7-5)",
+      "playerName": "Boeta Chamberlain",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 7,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1914537",
+      "minute": 6,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Boeta Chamberlain",
+      "detail": "Conversion (7-7)",
+      "playerName": "Boeta Chamberlain",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 7,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914538",
+      "minute": 7,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Wandisile Simelane",
+      "detail": "Try (12-7)",
+      "playerName": "Wandisile Simelane",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 12,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914539",
+      "minute": 8,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Sacha Feinberg-Mngomezulu",
+      "detail": "Conversion (14-7)",
+      "playerName": "Sacha Feinberg-Mngomezulu",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 14,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914543",
+      "minute": 16,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Neethling Fouche",
+      "detail": "Try (19-7)",
+      "playerName": "Neethling Fouche",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 19,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914544",
+      "minute": 17,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Sacha Feinberg-Mngomezulu",
+      "detail": "Conversion (21-7)",
+      "playerName": "Sacha Feinberg-Mngomezulu",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 21,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914553",
+      "minute": 21,
+      "period": "1H",
+      "type": "penalty_goal_made",
+      "team": "away",
+      "player": "Boeta Chamberlain",
+      "detail": "Penalty (21-10)",
+      "playerName": "Boeta Chamberlain",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 21,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1914562",
+      "minute": 22,
+      "period": "1H",
+      "type": "red_card",
+      "team": "home",
+      "player": "Neethling Fouche",
+      "detail": "Red card (21-10)",
+      "playerName": "Neethling Fouche",
+      "label": "Red card",
+      "scoreAfter": {
+        "home": 21,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1914558",
+      "minute": 26,
+      "period": "1H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Zachary Porthen",
+      "detail": "replaces Lleyton Davids",
+      "playerOn": "Zachary Porthen",
+      "playerOff": "Lleyton Davids",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914581",
+      "minute": 31,
+      "period": "1H",
+      "type": "penalty_goal_made",
+      "team": "home",
+      "player": "Sacha Feinberg-Mngomezulu",
+      "detail": "Penalty (24-10)",
+      "playerName": "Sacha Feinberg-Mngomezulu",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 24,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1914588",
+      "minute": 36,
+      "period": "1H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Lukhanyo Vokozela",
+      "detail": "replaces Bongi Mbonambi",
+      "playerOn": "Lukhanyo Vokozela",
+      "playerOff": "Bongi Mbonambi",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914697",
+      "minute": 44,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Ruan Ackermann",
+      "detail": "Try (29-10)",
+      "playerName": "Ruan Ackermann",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 29,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1914732",
+      "minute": 44,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Sacha Feinberg-Mngomezulu",
+      "detail": "Conversion (31-10)",
+      "playerName": "Sacha Feinberg-Mngomezulu",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 31,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1914729",
+      "minute": 46,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Nico Steyn",
+      "detail": "replaces Boeta Chamberlain",
+      "playerOn": "Nico Steyn",
+      "playerOff": "Boeta Chamberlain",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914768",
+      "minute": 51,
+      "period": "2H",
+      "type": "yellow_card",
+      "team": "away",
+      "player": "PJ Botha",
+      "detail": "Yellow card (31-10)",
+      "playerName": "PJ Botha",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 31,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1914799",
+      "minute": 53,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Kelly Mpeku",
+      "detail": "Try (31-15)",
+      "playerName": "Kelly Mpeku",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 31,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1914799-cm",
+      "minute": 53,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "away",
+      "player": null,
+      "detail": "Conversion missed (inferred) (31-15)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 31,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1914800",
+      "minute": 53,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Siya Kolisi",
+      "detail": "replaces Ruan Ackermann",
+      "playerOn": "Siya Kolisi",
+      "playerOff": "Ruan Ackermann",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914802",
+      "minute": 53,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Sikhumbuzo Notshe",
+      "detail": "replaces Sibabalo Qoma",
+      "playerOn": "Sikhumbuzo Notshe",
+      "playerOff": "Sibabalo Qoma",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914804",
+      "minute": 53,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "RF Schoeman",
+      "detail": "replaces Conraad van Vuuren",
+      "playerOn": "RF Schoeman",
+      "playerOff": "Conraad van Vuuren",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914806",
+      "minute": 53,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "SJ Kotze",
+      "detail": "replaces Boan Venter",
+      "playerOn": "SJ Kotze",
+      "playerOff": "Boan Venter",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914819",
+      "minute": 54,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Bathobele Hlekani",
+      "detail": "replaces Sibabalwe Mahashe",
+      "playerOn": "Bathobele Hlekani",
+      "playerOff": "Sibabalwe Mahashe",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914827",
+      "minute": 54,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Olly Reid",
+      "detail": "replaces Vernon Matongo",
+      "playerOn": "Olly Reid",
+      "playerOff": "Vernon Matongo",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914830",
+      "minute": 56,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Stefan Coetzee",
+      "detail": "replaces Morne van den Berg",
+      "playerOn": "Stefan Coetzee",
+      "playerOff": "Morne van den Berg",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914821",
+      "minute": 57,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Lleyton Davids",
+      "detail": "Try (36-15)",
+      "playerName": "Lleyton Davids",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 36,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1914821-cm",
+      "minute": 57,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (36-15)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 36,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1914822",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Yaqeen Ahmed",
+      "detail": "replaces Jurie Matthee",
+      "playerOn": "Yaqeen Ahmed",
+      "playerOff": "Jurie Matthee",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914824",
+      "minute": 59,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Lleyton Davids",
+      "detail": "Try (41-15)",
+      "playerName": "Lleyton Davids",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 41,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1914829",
+      "minute": 60,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Sacha Feinberg-Mngomezulu",
+      "detail": "Conversion (43-15)",
+      "playerName": "Sacha Feinberg-Mngomezulu",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 43,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1914832",
+      "minute": 63,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Riley Norton",
+      "detail": "Try (48-15)",
+      "playerName": "Riley Norton",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 48,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1914834",
+      "minute": 64,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Sacha Feinberg-Mngomezulu",
+      "detail": "Conversion (50-15)",
+      "playerName": "Sacha Feinberg-Mngomezulu",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 50,
+        "away": 15
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-19-car-dra",
+  "matchId": "urc-2026-12-19-car-dra",
+  "updated_at": "2026-12-19T15:38:25+00:00",
+  "final": false,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604084/competitions/604084/plays",
+      "fetched_at": "2026-12-19T15:38:25+00:00",
+      "espn_event_id": "604084",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1914717",
+      "minute": 7,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Che Hope",
+      "detail": "Try (0-5)",
+      "playerName": "Che Hope",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 0,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1914717-cm",
+      "minute": 7,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "away",
+      "player": null,
+      "detail": "Conversion missed (inferred) (0-5)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 0,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1914744",
+      "minute": 14,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Steffan Emanuel",
+      "detail": "Try (5-5)",
+      "playerName": "Steffan Emanuel",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 5,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1914745",
+      "minute": 15,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Callum Sheedy",
+      "detail": "Conversion (7-5)",
+      "playerName": "Callum Sheedy",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 7,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1914797",
+      "minute": 25,
+      "period": "1H",
+      "type": "penalty_goal_made",
+      "team": "away",
+      "player": "Tinus de Beer",
+      "detail": "Penalty (7-8)",
+      "playerName": "Tinus de Beer",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 7,
+        "away": 8
+      }
+    }
+  ]
+}

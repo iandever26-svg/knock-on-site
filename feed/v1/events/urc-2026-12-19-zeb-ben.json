@@ -1,0 +1,464 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-19-zeb-ben",
+  "matchId": "urc-2026-12-19-zeb-ben",
+  "updated_at": "2026-12-19T15:38:25+00:00",
+  "final": true,
+  "scores_verified": true,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604082/competitions/604082/plays",
+      "fetched_at": "2026-12-19T15:38:25+00:00",
+      "espn_event_id": "604082",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1914518",
+      "minute": 6,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Lorenzo Pani",
+      "detail": "Try (0-5)",
+      "playerName": "Lorenzo Pani",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 0,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1914519",
+      "minute": 7,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Jacob Umaga",
+      "detail": "Conversion (0-7)",
+      "playerName": "Jacob Umaga",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 0,
+        "away": 7
+      }
+    },
+    {
+      "id": "espn-1914524",
+      "minute": 16,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Jacob Umaga",
+      "detail": "Try (0-12)",
+      "playerName": "Jacob Umaga",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 0,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1914527",
+      "minute": 16,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Jacob Umaga",
+      "detail": "Conversion (0-14)",
+      "playerName": "Jacob Umaga",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 0,
+        "away": 14
+      }
+    },
+    {
+      "id": "espn-1914528",
+      "minute": 19,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Alessandro Ortombina",
+      "detail": "Try (5-14)",
+      "playerName": "Alessandro Ortombina",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 5,
+        "away": 14
+      }
+    },
+    {
+      "id": "espn-1914529",
+      "minute": 20,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Giovanni Montemauri",
+      "detail": "Conversion (7-14)",
+      "playerName": "Giovanni Montemauri",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 7,
+        "away": 14
+      }
+    },
+    {
+      "id": "espn-1914540",
+      "minute": 32,
+      "period": "1H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Octavio Barbatti",
+      "detail": "replaces Sergio Pelliccioli",
+      "playerOn": "Octavio Barbatti",
+      "playerOff": "Sergio Pelliccioli",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914546",
+      "minute": 41,
+      "period": "1H",
+      "type": "yellow_card",
+      "team": "home",
+      "player": "Muhamed Hasa",
+      "detail": "Yellow card (7-14)",
+      "playerName": "Muhamed Hasa",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 7,
+        "away": 14
+      }
+    },
+    {
+      "id": "espn-1914560",
+      "minute": 41,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Matias Medrano",
+      "detail": "replaces Mirco Spagnolo",
+      "playerOn": "Matias Medrano",
+      "playerOff": "Mirco Spagnolo",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914555",
+      "minute": 42,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Jacob Umaga",
+      "detail": "Try (7-19)",
+      "playerName": "Jacob Umaga",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 7,
+        "away": 19
+      }
+    },
+    {
+      "id": "espn-1914548",
+      "minute": 43,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Jacob Umaga",
+      "detail": "Conversion (7-21)",
+      "playerName": "Jacob Umaga",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 7,
+        "away": 21
+      }
+    },
+    {
+      "id": "espn-1914584",
+      "minute": 47,
+      "period": "2H",
+      "type": "penalty_goal_made",
+      "team": "home",
+      "player": "Giovanni Montemauri",
+      "detail": "Penalty (10-21)",
+      "playerName": "Giovanni Montemauri",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 10,
+        "away": 21
+      }
+    },
+    {
+      "id": "espn-1914586",
+      "minute": 49,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Sergio Pelliccioli",
+      "detail": "replaces Jacopo Trulla",
+      "playerOn": "Sergio Pelliccioli",
+      "playerOff": "Jacopo Trulla",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914591",
+      "minute": 51,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Jacopo Trulla",
+      "detail": "replaces Sergio Pelliccioli",
+      "playerOn": "Jacopo Trulla",
+      "playerOff": "Sergio Pelliccioli",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914642",
+      "minute": 54,
+      "period": "2H",
+      "type": "yellow_card",
+      "team": "home",
+      "player": "Tommaso Di Bartolomeo",
+      "detail": "Yellow card (10-21)",
+      "playerName": "Tommaso Di Bartolomeo",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 10,
+        "away": 21
+      }
+    },
+    {
+      "id": "espn-1914645",
+      "minute": 57,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Giulio Marini",
+      "detail": "replaces Federico Ruzza",
+      "playerOn": "Giulio Marini",
+      "playerOff": "Federico Ruzza",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914647",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Matteo Canali",
+      "detail": "replaces Alex Mattioli",
+      "playerOn": "Matteo Canali",
+      "playerOff": "Alex Mattioli",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914657",
+      "minute": 58,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Francisco Minervino",
+      "detail": "replaces Simone Gesi",
+      "playerOn": "Francisco Minervino",
+      "playerOff": "Simone Gesi",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914708",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Marcos Gallorini",
+      "detail": "replaces Giosue Zilocchi",
+      "playerOn": "Marcos Gallorini",
+      "playerOff": "Giosue Zilocchi",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914710",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Jean Smith",
+      "detail": "replaces Lorenzo Pani",
+      "playerOn": "Jean Smith",
+      "playerOff": "Lorenzo Pani",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914712",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Onisi Ratave",
+      "detail": "replaces Ignacio Mendy",
+      "playerOn": "Onisi Ratave",
+      "playerOff": "Ignacio Mendy",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914714",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Bautista Stavile",
+      "detail": "replaces Francesco Ruffolo",
+      "playerOn": "Bautista Stavile",
+      "playerOff": "Francesco Ruffolo",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914719",
+      "minute": 67,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Siua Maile",
+      "detail": "replaces Bautista Bernasconi",
+      "playerOn": "Siua Maile",
+      "playerOff": "Bautista Bernasconi",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914722",
+      "minute": 67,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "George Reeves",
+      "detail": "replaces Manuel Zuliani",
+      "playerOn": "George Reeves",
+      "playerOff": "Manuel Zuliani",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914724",
+      "minute": 67,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": null,
+      "detail": "replaces Manuel Zuliani",
+      "playerOff": "Manuel Zuliani",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914742",
+      "minute": 68,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Giovanni Licata",
+      "detail": "replaces Giovanni Montemauri",
+      "playerOn": "Giovanni Licata",
+      "playerOff": "Giovanni Montemauri",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914733",
+      "minute": 68,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Federico Pisani",
+      "detail": "replaces Muhamed Hasa",
+      "playerOn": "Federico Pisani",
+      "playerOff": "Muhamed Hasa",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914746",
+      "minute": 69,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Tommaso Allan",
+      "detail": "replaces Mirko Belloni",
+      "playerOn": "Tommaso Allan",
+      "playerOff": "Mirko Belloni",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914749",
+      "minute": 70,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Simone Gesi",
+      "detail": "replaces Tommaso Di Bartolomeo",
+      "playerOn": "Simone Gesi",
+      "playerOff": "Tommaso Di Bartolomeo",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914761",
+      "minute": 70,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": null,
+      "detail": "replaces Tommaso Di Bartolomeo",
+      "playerOff": "Tommaso Di Bartolomeo",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914735",
+      "minute": 70,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Andy Uren",
+      "detail": "replaces Louis Werchon",
+      "playerOn": "Andy Uren",
+      "playerOff": "Louis Werchon",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914752",
+      "minute": 73,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Thomas Dominguez",
+      "detail": "replaces Alessandro Fusco",
+      "playerOn": "Thomas Dominguez",
+      "playerOff": "Alessandro Fusco",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1914812",
+      "minute": 78,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Bautista Stavile",
+      "detail": "Try (15-21)",
+      "playerName": "Bautista Stavile",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 15,
+        "away": 21
+      }
+    },
+    {
+      "id": "espn-1914813",
+      "minute": 79,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Tommaso Allan",
+      "detail": "Conversion (17-21)",
+      "playerName": "Tommaso Allan",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 17,
+        "away": 21
+      }
+    }
+  ]
+}
