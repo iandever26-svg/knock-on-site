@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-26-osp-sca",
+  "matchId": "urc-2026-12-26-osp-sca",
+  "updated_at": "2026-12-26T20:29:10+00:00",
+  "final": true,
+  "scores_verified": true,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604089/competitions/604089/plays",
+      "fetched_at": "2026-12-26T20:29:10+00:00",
+      "espn_event_id": "604089",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1916503",
+      "minute": 17,
+      "period": "1H",
+      "type": "penalty_goal_made",
+      "team": "away",
+      "player": "Sam Costelow",
+      "detail": "Penalty (0-3)",
+      "playerName": "Sam Costelow",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 0,
+        "away": 3
+      }
+    },
+    {
+      "id": "espn-1916521",
+      "minute": 24,
+      "period": "1H",
+      "type": "red_card",
+      "team": "away",
+      "player": "Sam Lousi",
+      "detail": "Red card (0-3)",
+      "playerName": "Sam Lousi",
+      "label": "Red card",
+      "scoreAfter": {
+        "home": 0,
+        "away": 3
+      }
+    },
+    {
+      "id": "espn-1916507",
+      "minute": 26,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Sam Parry",
+      "detail": "Try (5-3)",
+      "playerName": "Sam Parry",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 5,
+        "away": 3
+      }
+    },
+    {
+      "id": "espn-1916508",
+      "minute": 26,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Lawson Creighton",
+      "detail": "Conversion (7-3)",
+      "playerName": "Lawson Creighton",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 7,
+        "away": 3
+      }
+    },
+    {
+      "id": "espn-1916513",
+      "minute": 34,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Sam Parry",
+      "detail": "Try (12-3)",
+      "playerName": "Sam Parry",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 12,
+        "away": 3
+      }
+    },
+    {
+      "id": "espn-1916520",
+      "minute": 35,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Lawson Creighton",
+      "detail": "Conversion (14-3)",
+      "playerName": "Lawson Creighton",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 14,
+        "away": 3
+      }
+    },
+    {
+      "id": "espn-1916515",
+      "minute": 41,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Keelan Giles",
+      "detail": "Try (19-3)",
+      "playerName": "Keelan Giles",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 19,
+        "away": 3
+      }
+    },
+    {
+      "id": "espn-1916515-cm",
+      "minute": 41,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (19-3)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 19,
+        "away": 3
+      }
+    },
+    {
+      "id": "espn-1916526",
+      "minute": 41,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Harri Wilde",
+      "detail": "replaces Lawson Creighton",
+      "playerOn": "Harri Wilde",
+      "playerOff": "Lawson Creighton",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916528",
+      "minute": 41,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Luke Morgan",
+      "detail": "replaces Tom Rogers",
+      "playerOn": "Luke Morgan",
+      "playerOff": "Tom Rogers",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916530",
+      "minute": 41,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Joe Apikotoa",
+      "detail": "replaces Archer Holz",
+      "playerOn": "Joe Apikotoa",
+      "playerOff": "Archer Holz",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916524",
+      "minute": 42,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Macs Page",
+      "detail": "Try (19-8)",
+      "playerName": "Macs Page",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 19,
+        "away": 8
+      }
+    },
+    {
+      "id": "espn-1916525",
+      "minute": 42,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Sam Costelow",
+      "detail": "Conversion (19-10)",
+      "playerName": "Sam Costelow",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 19,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1916532",
+      "minute": 43,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Will Evans",
+      "detail": "replaces Sam Lousi",
+      "playerOn": "Will Evans",
+      "playerOff": "Sam Lousi",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916534",
+      "minute": 47,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Sam Parry",
+      "detail": "Try (24-10)",
+      "playerName": "Sam Parry",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 24,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1916535",
+      "minute": 48,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Harri Wilde",
+      "detail": "Conversion (26-10)",
+      "playerName": "Harri Wilde",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 26,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1916536",
+      "minute": 53,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "John McKee",
+      "detail": "replaces Ryan Elias",
+      "playerOn": "John McKee",
+      "playerOff": "Ryan Elias",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916542",
+      "minute": 55,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Josh Morse",
+      "detail": "replaces Corey Domachowski",
+      "playerOn": "Josh Morse",
+      "playerOff": "Corey Domachowski",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916538",
+      "minute": 56,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Ross Moriarty",
+      "detail": "replaces Harri Deaves",
+      "playerOn": "Ross Moriarty",
+      "playerOff": "Harri Deaves",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916540",
+      "minute": 56,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Steffan Thomas",
+      "detail": "replaces Gareth Thomas",
+      "playerOn": "Steffan Thomas",
+      "playerOff": "Gareth Thomas",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916552",
+      "minute": 62,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Lalakai Foketi",
+      "detail": "Try (31-10)",
+      "playerName": "Lalakai Foketi",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 31,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1916592",
+      "minute": 63,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Harri Wilde",
+      "detail": "Conversion (33-10)",
+      "playerName": "Harri Wilde",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 33,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1916554",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Lewis Lloyd",
+      "detail": "replaces Sam Parry",
+      "playerOn": "Lewis Lloyd",
+      "playerOff": "Sam Parry",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916556",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Luke Davies",
+      "detail": "replaces Owen Watkin",
+      "playerOn": "Luke Davies",
+      "playerOff": "Owen Watkin",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916558",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Ben Warren",
+      "detail": "replaces Tom Botha",
+      "playerOn": "Ben Warren",
+      "playerOff": "Tom Botha",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916560",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Carwyn Leggatt-Jones",
+      "detail": "replaces Sam Costelow",
+      "playerOn": "Carwyn Leggatt-Jones",
+      "playerOff": "Sam Costelow",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916562",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Archie Hughes",
+      "detail": "replaces Dane Blacker",
+      "playerOn": "Archie Hughes",
+      "playerOff": "Dane Blacker",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916596",
+      "minute": 66,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Keelan Giles",
+      "detail": "Try (38-10)",
+      "playerName": "Keelan Giles",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 38,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1916596-cm",
+      "minute": 66,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (38-10)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 38,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1916578",
+      "minute": 69,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Joe Roberts",
+      "detail": "Try (38-15)",
+      "playerName": "Joe Roberts",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 38,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1916578-cm",
+      "minute": 69,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "away",
+      "player": null,
+      "detail": "Conversion missed (inferred) (38-15)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 38,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1916583",
+      "minute": 69,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Johnny Williams",
+      "detail": "replaces Ellis Mee",
+      "playerOn": "Johnny Williams",
+      "playerOff": "Ellis Mee",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916581",
+      "minute": 69,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Huw Sutton",
+      "detail": "replaces Rhys Davies",
+      "playerOn": "Huw Sutton",
+      "playerOff": "Rhys Davies",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916587",
+      "minute": 73,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Osian Williams",
+      "detail": "replaces Taine Plumtree",
+      "playerOn": "Osian Williams",
+      "playerOff": "Taine Plumtree",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916591",
+      "minute": 75,
+      "period": "2H",
+      "type": "yellow_card",
+      "team": "home",
+      "player": "Marika Koroibete",
+      "detail": "Yellow card (38-15)",
+      "playerName": "Marika Koroibete",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 38,
+        "away": 15
+      }
+    },
+    {
+      "id": "espn-1916595",
+      "minute": 77,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Josh MacLeod",
+      "detail": "Try (38-20)",
+      "playerName": "Josh MacLeod",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 38,
+        "away": 20
+      }
+    },
+    {
+      "id": "espn-1916595-cm",
+      "minute": 77,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "away",
+      "player": null,
+      "detail": "Conversion missed (inferred) (38-20)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 38,
+        "away": 20
+      }
+    },
+    {
+      "id": "espn-1916597",
+      "minute": 80,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Lewis Lloyd",
+      "detail": "Try (43-20)",
+      "playerName": "Lewis Lloyd",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 43,
+        "away": 20
+      }
+    },
+    {
+      "id": "espn-1916598",
+      "minute": 81,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Harri Wilde",
+      "detail": "Conversion (45-20)",
+      "playerName": "Harri Wilde",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 45,
+        "away": 20
+      }
+    }
+  ]
+}

@@ -2,13 +2,14 @@
   "schema_version": "1.0.0",
   "match_id": "urc-2026-12-26-dra-car",
   "matchId": "urc-2026-12-26-dra-car",
-  "updated_at": "2026-12-26T16:42:17+00:00",
-  "final": false,
+  "updated_at": "2026-12-26T20:29:10+00:00",
+  "final": true,
+  "scores_verified": true,
   "provenance": [
     {
       "source_name": "espn_core_api",
       "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604088/competitions/604088/plays",
-      "fetched_at": "2026-12-26T16:42:17+00:00",
+      "fetched_at": "2026-12-26T20:29:10+00:00",
       "espn_event_id": "604088",
       "espn_league_id": 270557
     }
@@ -336,6 +337,87 @@
       "detail": "replaces Terrell Peita",
       "playerOn": "Elliot Dee",
       "playerOff": "Terrell Peita",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916486",
+      "minute": 71,
+      "period": "2H",
+      "type": "yellow_card",
+      "team": "away",
+      "player": "Rory Thornton",
+      "detail": "Yellow card (15-19)",
+      "playerName": "Rory Thornton",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 15,
+        "away": 19
+      }
+    },
+    {
+      "id": "espn-1916485",
+      "minute": 73,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Wyn Jones",
+      "detail": "Try (20-19)",
+      "playerName": "Wyn Jones",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 20,
+        "away": 19
+      }
+    },
+    {
+      "id": "espn-1916487",
+      "minute": 73,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Jac Lloyd",
+      "detail": "Conversion (22-19)",
+      "playerName": "Jac Lloyd",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 22,
+        "away": 19
+      }
+    },
+    {
+      "id": "espn-1916488",
+      "minute": 73,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Terrell Peita",
+      "detail": "replaces Elliot Dee",
+      "playerOn": "Terrell Peita",
+      "playerOff": "Elliot Dee",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916495",
+      "minute": 74,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Semisi Paea",
+      "detail": "replaces Alex Mann",
+      "playerOn": "Semisi Paea",
+      "playerOff": "Alex Mann",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916497",
+      "minute": 74,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Dan Thomas",
+      "detail": "replaces Taine Basham",
+      "playerOn": "Dan Thomas",
+      "playerOff": "Taine Basham",
       "label": "Substitution"
     }
   ]

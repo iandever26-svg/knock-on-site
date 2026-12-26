@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generatedAt": "2026-12-26T16:42:18+00:00",
-  "updatedAt": "2026-12-26T16:42:18+00:00",
+  "generatedAt": "2026-12-26T20:29:11+00:00",
+  "updatedAt": "2026-12-26T20:29:11+00:00",
   "standings": true,
   "standingsUpdatedAt": "2026-10-31T21:50:56+00:00",
   "matches": [
@@ -519,21 +519,21 @@
       "match_id": "urc-2026-12-26-dra-car",
       "kickoff": "2026-12-26T15:00:00+00:00",
       "score": true,
-      "scoreUpdatedAt": "2026-12-26T16:42:17+00:00",
+      "scoreUpdatedAt": "2026-12-26T20:29:09+00:00",
       "lineup": false,
       "lineupUpdatedAt": null,
       "events": true,
-      "eventsUpdatedAt": "2026-12-26T16:42:17+00:00"
+      "eventsUpdatedAt": "2026-12-26T20:29:10+00:00"
     },
     {
       "match_id": "urc-2026-12-26-osp-sca",
       "kickoff": "2026-12-26T17:30:00+00:00",
-      "score": false,
-      "scoreUpdatedAt": null,
+      "score": true,
+      "scoreUpdatedAt": "2026-12-26T20:29:09+00:00",
       "lineup": false,
       "lineupUpdatedAt": null,
-      "events": false,
-      "eventsUpdatedAt": null
+      "events": true,
+      "eventsUpdatedAt": "2026-12-26T20:29:10+00:00"
     },
     {
       "match_id": "urc-2026-12-27-ben-zeb",
