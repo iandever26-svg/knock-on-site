@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generatedAt": "2026-12-19T22:11:49+00:00",
-  "updatedAt": "2026-12-19T22:11:49+00:00",
+  "generatedAt": "2026-12-26T16:42:18+00:00",
+  "updatedAt": "2026-12-26T16:42:18+00:00",
   "standings": true,
   "standingsUpdatedAt": "2026-10-31T21:50:56+00:00",
   "matches": [
@@ -514,6 +514,66 @@
       "lineupUpdatedAt": null,
       "events": true,
       "eventsUpdatedAt": "2026-12-19T15:38:25+00:00"
+    },
+    {
+      "match_id": "urc-2026-12-26-dra-car",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "score": true,
+      "scoreUpdatedAt": "2026-12-26T16:42:17+00:00",
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": true,
+      "eventsUpdatedAt": "2026-12-26T16:42:17+00:00"
+    },
+    {
+      "match_id": "urc-2026-12-26-osp-sca",
+      "kickoff": "2026-12-26T17:30:00+00:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": false,
+      "eventsUpdatedAt": null
+    },
+    {
+      "match_id": "urc-2026-12-27-ben-zeb",
+      "kickoff": "2026-12-27T13:30:00+00:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": false,
+      "eventsUpdatedAt": null
+    },
+    {
+      "match_id": "urc-2026-12-27-edi-gla",
+      "kickoff": "2026-12-27T15:00:00+00:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": false,
+      "eventsUpdatedAt": null
+    },
+    {
+      "match_id": "urc-2026-12-27-mun-lei",
+      "kickoff": "2026-12-27T19:45:00+00:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": false,
+      "eventsUpdatedAt": null
+    },
+    {
+      "match_id": "urc-2026-12-27-uls-con",
+      "kickoff": "2026-12-27T17:30:00+00:00",
+      "score": false,
+      "scoreUpdatedAt": null,
+      "lineup": false,
+      "lineupUpdatedAt": null,
+      "events": false,
+      "eventsUpdatedAt": null
     },
     {
       "match_id": "top14-2026-11-28-bay-cas",

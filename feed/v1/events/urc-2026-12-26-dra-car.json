@@ -1,0 +1,342 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "urc-2026-12-26-dra-car",
+  "matchId": "urc-2026-12-26-dra-car",
+  "updated_at": "2026-12-26T16:42:17+00:00",
+  "final": false,
+  "provenance": [
+    {
+      "source_name": "espn_core_api",
+      "url": "https://sports.core.api.espn.com/v2/sports/rugby/leagues/270557/events/604088/competitions/604088/plays",
+      "fetched_at": "2026-12-26T16:42:17+00:00",
+      "espn_event_id": "604088",
+      "espn_league_id": 270557
+    }
+  ],
+  "events": [
+    {
+      "id": "espn-1916339",
+      "minute": 6,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Elijah Evans",
+      "detail": "Try (0-5)",
+      "playerName": "Elijah Evans",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 0,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1916339-cm",
+      "minute": 6,
+      "period": "1H",
+      "type": "conversion_missed",
+      "team": "away",
+      "player": null,
+      "detail": "Conversion missed (inferred) (0-5)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 0,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1916341",
+      "minute": 11,
+      "period": "1H",
+      "type": "penalty_goal_made",
+      "team": "home",
+      "player": "Angus O'Brien",
+      "detail": "Penalty (3-5)",
+      "playerName": "Angus O'Brien",
+      "label": "Penalty",
+      "scoreAfter": {
+        "home": 3,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1916348",
+      "minute": 16,
+      "period": "1H",
+      "type": "try",
+      "team": "home",
+      "player": "Thomas Young",
+      "detail": "Try (8-5)",
+      "playerName": "Thomas Young",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 8,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1916349",
+      "minute": 17,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "home",
+      "player": "Angus O'Brien",
+      "detail": "Conversion (10-5)",
+      "playerName": "Angus O'Brien",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 10,
+        "away": 5
+      }
+    },
+    {
+      "id": "espn-1916359",
+      "minute": 21,
+      "period": "1H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Jac Lloyd",
+      "detail": "replaces Angus O'Brien",
+      "playerOn": "Jac Lloyd",
+      "playerOff": "Angus O'Brien",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916361",
+      "minute": 30,
+      "period": "1H",
+      "type": "try",
+      "team": "away",
+      "player": "Alex Mann",
+      "detail": "Try (10-10)",
+      "playerName": "Alex Mann",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 10,
+        "away": 10
+      }
+    },
+    {
+      "id": "espn-1916363",
+      "minute": 30,
+      "period": "1H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Jarrod Evans",
+      "detail": "Conversion (10-12)",
+      "playerName": "Jarrod Evans",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 10,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1916375",
+      "minute": 46,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Le Roux Malan",
+      "detail": "replaces Jarrod Evans",
+      "playerOn": "Le Roux Malan",
+      "playerOff": "Jarrod Evans",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916374",
+      "minute": 47,
+      "period": "2H",
+      "type": "try",
+      "team": "home",
+      "player": "Terrell Peita",
+      "detail": "Try (15-12)",
+      "playerName": "Terrell Peita",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 15,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1916374-cm",
+      "minute": 47,
+      "period": "2H",
+      "type": "conversion_missed",
+      "team": "home",
+      "player": null,
+      "detail": "Conversion missed (inferred) (15-12)",
+      "label": "Conversion missed",
+      "inferred": true,
+      "scoreAfter": {
+        "home": 15,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1916381",
+      "minute": 50,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Dillon Lewis",
+      "detail": "replaces Chris Coleman",
+      "playerOn": "Dillon Lewis",
+      "playerOff": "Chris Coleman",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916383",
+      "minute": 50,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Matthew Screech",
+      "detail": "replaces Levi Douglas",
+      "playerOn": "Matthew Screech",
+      "playerOff": "Levi Douglas",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916385",
+      "minute": 50,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Harry Beddall",
+      "detail": "replaces Thomas Young",
+      "playerOn": "Harry Beddall",
+      "playerOff": "Thomas Young",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916377",
+      "minute": 50,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Wyn Jones",
+      "detail": "replaces Jordan Morris",
+      "playerOn": "Wyn Jones",
+      "playerOff": "Jordan Morris",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916433",
+      "minute": 59,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Javan Sebastian",
+      "detail": "replaces Keiron Assiratti",
+      "playerOn": "Javan Sebastian",
+      "playerOff": "Keiron Assiratti",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916425",
+      "minute": 59,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Evan Lloyd",
+      "detail": "replaces Liam Belcher",
+      "playerOn": "Evan Lloyd",
+      "playerOff": "Liam Belcher",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916435",
+      "minute": 59,
+      "period": "2H",
+      "type": "substitution",
+      "team": "away",
+      "player": "Rhys Barratt",
+      "detail": "replaces Scott Sio",
+      "playerOn": "Rhys Barratt",
+      "playerOff": "Scott Sio",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916419",
+      "minute": 59,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Brodie Coghlan",
+      "detail": "replaces Elliot Dee",
+      "playerOn": "Brodie Coghlan",
+      "playerOff": "Elliot Dee",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916438",
+      "minute": 60,
+      "period": "2H",
+      "type": "yellow_card",
+      "team": "home",
+      "player": "Brodie Coghlan",
+      "detail": "Yellow card (15-12)",
+      "playerName": "Brodie Coghlan",
+      "label": "Yellow card",
+      "scoreAfter": {
+        "home": 15,
+        "away": 12
+      }
+    },
+    {
+      "id": "espn-1916441",
+      "minute": 61,
+      "period": "2H",
+      "type": "try",
+      "team": "away",
+      "player": "Evan Lloyd",
+      "detail": "Try (15-17)",
+      "playerName": "Evan Lloyd",
+      "label": "Try",
+      "scoreAfter": {
+        "home": 15,
+        "away": 17
+      }
+    },
+    {
+      "id": "espn-1916442",
+      "minute": 62,
+      "period": "2H",
+      "type": "conversion_made",
+      "team": "away",
+      "player": "Ben Thomas",
+      "detail": "Conversion (15-19)",
+      "playerName": "Ben Thomas",
+      "label": "Conversion",
+      "scoreAfter": {
+        "home": 15,
+        "away": 19
+      }
+    },
+    {
+      "id": "espn-1916463",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Rhodri Williams",
+      "detail": "replaces Che Hope",
+      "playerOn": "Rhodri Williams",
+      "playerOff": "Che Hope",
+      "label": "Substitution"
+    },
+    {
+      "id": "espn-1916465",
+      "minute": 64,
+      "period": "2H",
+      "type": "substitution",
+      "team": "home",
+      "player": "Elliot Dee",
+      "detail": "replaces Terrell Peita",
+      "playerOn": "Elliot Dee",
+      "playerOff": "Terrell Peita",
+      "label": "Substitution"
+    }
+  ]
+}
